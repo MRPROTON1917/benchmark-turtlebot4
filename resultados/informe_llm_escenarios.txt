@@ -1,0 +1,1885 @@
+================================================================================
+INFORME DETALLADO: COMPARATIVA LLM — BARRIDO PARAMÉTRICO
+Fecha: 2026-03-22 20:56
+================================================================================
+
+HARDWARE
+----------------------------------------
+  Plataforma:  aarch64
+  CPU cores:   4
+  RAM total:   3789.8 MB
+  RAM libre:   1501.5 MB
+  Sistema:     Linux-5.15.0-1093-raspi-aarch64-with-glibc2.35
+
+
+================================================================================
+ESCENARIO: Impacto de max_tokens en rendimiento
+Variable: max_tokens = [10, 20, 40, 60, 80, 120]
+Parámetros fijos: {'n_ctx': 256, 'n_threads': 2}
+================================================================================
+
+  ┌─ MODELO: Qwen2.5-0.5B (498.0 MB)
+  │
+  ├─ max_tokens = 10
+  │  Params: n_ctx=256, threads=2, max_tokens=10
+  │  Carga: 1.45s | RAM carga: 605.8 MB | RAM pico: 613.9 MB
+  │  Promedios: 2.68 tok/s | 3.069s total | 0.223s 1er token | CPU 199.7%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.399s, 1.14 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 3.226s, 2.48 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.789s, 2.87 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuent"
+  │       (10 tok, 2.953s, 3.39 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.13s, 1.88 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa"
+  │       (10 tok, 3.264s, 3.06 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.496s, 2.4 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anth"
+  │       (10 tok, 3.133s, 3.19 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué"
+  │       (10 tok, 3.227s, 3.1 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para"
+  │       (10 tok, 3.076s, 3.25 tok/s)
+  │
+  ├─ max_tokens = 20
+  │  Params: n_ctx=256, threads=2, max_tokens=20
+  │  Carga: 1.08s | RAM carga: 608.8 MB | RAM pico: 617.0 MB
+  │  Promedios: 2.82 tok/s | 3.618s total | 0.215s 1er token | CPU 197.8%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.187s, 1.19 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 3.054s, 2.62 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.831s, 2.83 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.807s, 3.15 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.138s, 1.87 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.781s, 3.35 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.486s, 2.41 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.795s, 3.16 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.251s, 3.53 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día"
+  │       (20 tok, 4.85s, 4.12 tok/s)
+  │
+  ├─ max_tokens = 40
+  │  Params: n_ctx=256, threads=2, max_tokens=40
+  │  Carga: 1.06s | RAM carga: 613.6 MB | RAM pico: 616.8 MB
+  │  Promedios: 2.75 tok/s | 3.756s total | 0.219s 1er token | CPU 196.2%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.289s, 1.17 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.994s, 2.67 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.961s, 2.7 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.711s, 3.23 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.113s, 1.89 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.78s, 3.35 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.493s, 2.41 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.774s, 3.18 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.545s, 3.3 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.896s, 3.56 tok/s)
+  │
+  ├─ max_tokens = 60
+  │  Params: n_ctx=256, threads=2, max_tokens=60
+  │  Carga: 1.03s | RAM carga: 613.6 MB | RAM pico: 617.1 MB
+  │  Promedios: 2.83 tok/s | 3.666s total | 0.223s 1er token | CPU 198.3%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 3.765s, 1.33 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.496s, 3.2 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.825s, 2.83 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.64s, 3.3 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.963s, 2.04 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.537s, 3.53 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.486s, 2.41 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.761s, 3.19 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 5.512s, 2.72 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.676s, 3.7 tok/s)
+  │
+  ├─ max_tokens = 80
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 1.1s | RAM carga: 432.9 MB | RAM pico: 616.8 MB
+  │  Promedios: 2.76 tok/s | 3.754s total | 0.211s 1er token | CPU 195.7%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 3.938s, 1.27 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.556s, 3.13 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.817s, 2.84 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.913s, 3.07 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.078s, 1.92 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.744s, 3.37 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.315s, 2.59 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 4.147s, 2.89 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.665s, 3.22 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 6.368s, 3.3 tok/s)
+  │
+  ├─ max_tokens = 120
+  │  Params: n_ctx=256, threads=2, max_tokens=120
+  │  Carga: 1.05s | RAM carga: 613.5 MB | RAM pico: 616.7 MB
+  │  Promedios: 2.83 tok/s | 3.675s total | 0.213s 1er token | CPU 197.0%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.441s, 1.13 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.957s, 2.71 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.781s, 2.88 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.687s, 3.25 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.825s, 2.19 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.55s, 3.52 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.512s, 2.39 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.707s, 3.24 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.536s, 3.31 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.75s, 3.65 tok/s)
+  │
+  └─────────────────────────────────────
+
+  ┌─ MODELO: TinyLlama-1.1B (637.8 MB)
+  │
+  ├─ max_tokens = 10
+  │  Params: n_ctx=256, threads=2, max_tokens=10
+  │  Carga: 0.73s | RAM carga: 757.0 MB | RAM pico: 762.5 MB
+  │  Promedios: 1.8 tok/s | 5.764s total | 0.285s 1er token | CPU 214.5%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de"
+  │       (10 tok, 9.948s, 1.01 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asi"
+  │       (10 tok, 4.854s, 2.06 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:"
+  │       (10 tok, 4.999s, 2.0 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente."
+  │       (10 tok, 5.616s, 1.78 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa"
+  │       (10 tok, 5.373s, 1.86 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente."
+  │       (10 tok, 5.261s, 1.9 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12"
+  │       (10 tok, 5.171s, 1.93 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia"
+  │       (10 tok, 5.19s, 1.93 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente."
+  │       (10 tok, 5.606s, 1.78 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la represent"
+  │       (10 tok, 5.621s, 1.78 tok/s)
+  │
+  ├─ max_tokens = 20
+  │  Params: n_ctx=256, threads=2, max_tokens=20
+  │  Carga: 0.32s | RAM carga: 757.0 MB | RAM pico: 762.5 MB
+  │  Promedios: 2.38 tok/s | 8.593s total | 0.291s 1er token | CPU 201.9%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A"
+  │       (20 tok, 12.83s, 1.56 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español"
+  │       (20 tok, 8.189s, 2.44 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor"
+  │       (20 tok, 8.357s, 2.39 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo"
+  │       (20 tok, 8.737s, 2.29 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la"
+  │       (20 tok, 7.942s, 2.52 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo"
+  │       (20 tok, 8.321s, 2.4 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo hor"
+  │       (20 tok, 7.452s, 2.68 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado."
+  │       (20 tok, 7.437s, 2.69 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo"
+  │       (20 tok, 8.589s, 2.33 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los"
+  │       (20 tok, 8.08s, 2.48 tok/s)
+  │
+  ├─ max_tokens = 40
+  │  Params: n_ctx=256, threads=2, max_tokens=40
+  │  Carga: 0.32s | RAM carga: 757.0 MB | RAM pico: 762.4 MB
+  │  Promedios: 2.74 tok/s | 13.18s total | 0.291s 1er token | CPU 192.4%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 15.147s, 1.65 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.342s, 2.71 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4."
+  │       (40 tok, 13.878s, 2.88 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo"
+  │       (40 tok, 13.882s, 2.88 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La fr"
+  │       (40 tok, 13.799s, 2.9 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y"
+  │       (40 tok, 13.325s, 3.0 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 11.688s, 2.65 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 12.214s, 2.87 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?"
+  │       (40 tok, 14.225s, 2.81 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los rob"
+  │       (40 tok, 13.296s, 3.01 tok/s)
+  │
+  ├─ max_tokens = 60
+  │  Params: n_ctx=256, threads=2, max_tokens=60
+  │  Carga: 0.31s | RAM carga: 215.6 MB | RAM pico: 762.2 MB
+  │  Promedios: 3.0 tok/s | 15.797s total | 0.26s 1er token | CPU 196.6%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 14.99s, 1.67 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.624s, 2.64 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7."
+  │       (60 tok, 19.033s, 3.15 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la co"
+  │       (60 tok, 20.14s, 2.98 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el"
+  │       (60 tok, 18.473s, 3.25 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en"
+  │       (60 tok, 17.613s, 3.41 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.362s, 2.99 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.268s, 3.11 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (60 tok, 17.839s, 3.36 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos"
+  │       (60 tok, 17.625s, 3.4 tok/s)
+  │
+  ├─ max_tokens = 80
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 0.3s | RAM carga: 186.6 MB | RAM pico: 762.2 MB
+  │  Promedios: 3.14 tok/s | 18.248s total | 0.266s 1er token | CPU 200.1%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 13.608s, 1.84 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 9.55s, 2.93 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 23.105s, 3.46 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 23.088s, 3.46 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 23.977s, 3.34 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 20.479s, 3.42 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.149s, 3.05 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.219s, 3.12 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 23.445s, 3.41 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 23.858s, 3.35 tok/s)
+  │
+  ├─ max_tokens = 120
+  │  Params: n_ctx=256, threads=2, max_tokens=120
+  │  Carga: 0.3s | RAM carga: 182.4 MB | RAM pico: 762.5 MB
+  │  Promedios: 3.12 tok/s | 24.042s total | 0.263s 1er token | CPU 194.5%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 14.351s, 1.74 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.267s, 2.73 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+10. Un parque.
+11. Una ciudad.
+12. Un puente.
+13. Un cementerio.
+14. Un campo de golf."
+  │       (120 tok, 35.615s, 3.37 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿Cómo se llega a una cocinita? ¿Y por qué no puedo volver a casa? ¿Qué es lo que está pasando con mi familia? ¡Oh,"
+  │       (120 tok, 35.627s, 3.37 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa, puedo decir "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras. Elante de ti".
+
+En este caso,"
+  │       (120 tok, 33.035s, 3.63 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 21.298s, 3.29 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.292s, 3.01 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.304s, 3.1 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (120 tok, 33.818s, 3.55 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas.
+
+En el mundo de los robots asistenes, Eres Ana es la primera persona en tener una personalidad y experiencias propias. Su inteligencia y habilidad"
+  │       (120 tok, 34.814s, 3.45 tok/s)
+  │
+  └─────────────────────────────────────
+
+================================================================================
+ESCENARIO: Impacto de n_ctx (tamaño contexto) en rendimiento
+Variable: n_ctx = [128, 192, 256, 384, 512]
+Parámetros fijos: {'max_tokens': 80, 'n_threads': 2}
+================================================================================
+
+  ┌─ MODELO: Qwen2.5-0.5B (498.0 MB)
+  │
+  ├─ n_ctx = 128
+  │  Params: n_ctx=128, threads=2, max_tokens=80
+  │  Carga: 1.04s | RAM carga: 613.1 MB | RAM pico: 616.2 MB
+  │  Promedios: 3.13 tok/s | 3.308s total | 0.206s 1er token | CPU 211.7%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 3.777s, 1.32 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.496s, 3.2 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.416s, 3.31 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.323s, 3.61 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.819s, 2.2 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.116s, 3.89 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.103s, 2.85 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.457s, 3.47 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.178s, 3.59 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.399s, 3.89 tok/s)
+  │
+  ├─ n_ctx = 192
+  │  Params: n_ctx=192, threads=2, max_tokens=80
+  │  Carga: 1.05s | RAM carga: 613.1 MB | RAM pico: 616.2 MB
+  │  Promedios: 2.97 tok/s | 3.486s total | 0.207s 1er token | CPU 203.9%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.081s, 1.23 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.586s, 3.09 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.656s, 3.01 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.688s, 3.25 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.95s, 2.05 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.476s, 3.57 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.306s, 2.6 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.404s, 3.53 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.219s, 3.56 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.491s, 3.82 tok/s)
+  │
+  ├─ n_ctx = 256
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 1.03s | RAM carga: 613.0 MB | RAM pico: 616.5 MB
+  │  Promedios: 2.78 tok/s | 3.716s total | 0.239s 1er token | CPU 193.9%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.149s, 1.21 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 3.768s, 2.12 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.755s, 2.9 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 4.012s, 2.99 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.041s, 1.96 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.535s, 3.53 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.347s, 2.56 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.714s, 3.23 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.371s, 3.43 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.47s, 3.84 tok/s)
+  │
+  ├─ n_ctx = 384
+  │  Params: n_ctx=384, threads=2, max_tokens=80
+  │  Carga: 1.07s | RAM carga: 618.3 MB | RAM pico: 618.0 MB
+  │  Promedios: 2.77 tok/s | 3.735s total | 0.221s 1er token | CPU 194.5%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.288s, 1.17 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.786s, 2.87 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.788s, 2.87 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.828s, 3.13 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.396s, 1.67 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.917s, 3.25 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.284s, 2.63 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.727s, 3.22 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.775s, 3.14 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.563s, 3.78 tok/s)
+  │
+  ├─ n_ctx = 512
+  │  Params: n_ctx=512, threads=2, max_tokens=80
+  │  Carga: 1.16s | RAM carga: 620.8 MB | RAM pico: 624.3 MB
+  │  Promedios: 3.11 tok/s | 3.359s total | 0.202s 1er token | CPU 207.3%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.36s, 1.15 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.73s, 2.93 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.53s, 3.16 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.369s, 3.56 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.816s, 2.2 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.195s, 3.81 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.044s, 2.94 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.445s, 3.48 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.081s, 3.68 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.021s, 4.18 tok/s)
+  │
+  └─────────────────────────────────────
+
+  ┌─ MODELO: TinyLlama-1.1B (637.8 MB)
+  │
+  ├─ n_ctx = 128
+  │  Params: n_ctx=128, threads=2, max_tokens=80
+  │  Carga: 0.71s | RAM carga: 764.7 MB | RAM pico: 769.8 MB
+  │  Promedios: 2.96 tok/s | 17.967s total | 0.279s 1er token | CPU 194.1%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 13.639s, 1.83 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 9.735s, 2.88 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio."
+  │       (72 tok, 20.994s, 3.43 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Pod"
+  │       (70 tok, 21.363s, 3.28 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que est"
+  │       (72 tok, 20.891s, 3.45 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 22.491s, 3.11 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 11.474s, 2.7 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 12.682s, 2.76 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (70 tok, 23.274s, 3.01 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus activ"
+  │       (72 tok, 23.131s, 3.11 tok/s)
+  │
+  ├─ n_ctx = 192
+  │  Params: n_ctx=192, threads=2, max_tokens=80
+  │  Carga: 0.33s | RAM carga: 764.7 MB | RAM pico: 770.3 MB
+  │  Promedios: 3.0 tok/s | 19.053s total | 0.271s 1er token | CPU 194.3%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 15.156s, 1.65 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.885s, 2.57 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 25.696s, 3.11 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 24.613s, 3.25 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 23.325s, 3.43 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 21.397s, 3.27 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.471s, 2.96 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.467s, 3.05 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 23.723s, 3.37 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 23.799s, 3.36 tok/s)
+  │
+  ├─ n_ctx = 256
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 0.31s | RAM carga: 189.9 MB | RAM pico: 770.3 MB
+  │  Promedios: 2.94 tok/s | 19.501s total | 0.279s 1er token | CPU 192.3%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 14.765s, 1.69 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.525s, 2.66 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 25.526s, 3.13 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 25.961s, 3.08 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 25.749s, 3.11 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 23.029s, 3.04 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.587s, 2.93 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.628s, 3.01 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 23.933s, 3.34 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 23.307s, 3.43 tok/s)
+  │
+  ├─ n_ctx = 384
+  │  Params: n_ctx=384, threads=2, max_tokens=80
+  │  Carga: 0.3s | RAM carga: 239.6 MB | RAM pico: 772.1 MB
+  │  Promedios: 2.9 tok/s | 19.636s total | 0.278s 1er token | CPU 191.3%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 14.018s, 1.78 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.704s, 2.62 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 23.692s, 3.38 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 24.062s, 3.32 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 24.693s, 3.24 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 22.683s, 3.09 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 11.571s, 2.68 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 12.985s, 2.7 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 26.33s, 3.04 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 25.621s, 3.12 tok/s)
+  │
+  ├─ n_ctx = 512
+  │  Params: n_ctx=512, threads=2, max_tokens=80
+  │  Carga: 0.31s | RAM carga: 769.2 MB | RAM pico: 774.8 MB
+  │  Promedios: 3.01 tok/s | 19.012s total | 0.268s 1er token | CPU 196.2%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 13.954s, 1.79 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 10.018s, 2.8 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 23.736s, 3.37 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 24.307s, 3.29 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 25.013s, 3.2 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 23.0s, 3.04 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.871s, 2.85 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.51s, 3.04 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 24.001s, 3.33 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 23.707s, 3.37 tok/s)
+  │
+  └─────────────────────────────────────
+
+================================================================================
+ESCENARIO: Impacto de n_threads en rendimiento
+Variable: n_threads = [1, 2, 3, 4]
+Parámetros fijos: {'max_tokens': 80, 'n_ctx': 256}
+================================================================================
+
+  ┌─ MODELO: Qwen2.5-0.5B (498.0 MB)
+  │
+  ├─ n_threads = 1
+  │  Params: n_ctx=256, threads=1, max_tokens=80
+  │  Carga: 1.12s | RAM carga: 625.6 MB | RAM pico: 628.8 MB
+  │  Promedios: 2.52 tok/s | 4.099s total | 0.285s 1er token | CPU 150.7%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.226s, 1.18 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 3.133s, 2.55 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 3.114s, 2.57 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 4.23s, 2.84 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.154s, 1.86 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 5.551s, 2.88 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.526s, 2.37 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 4.137s, 2.9 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 5.195s, 2.89 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 6.724s, 3.12 tok/s)
+  │
+  ├─ n_threads = 2
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 1.05s | RAM carga: 625.5 MB | RAM pico: 628.9 MB
+  │  Promedios: 3.04 tok/s | 3.404s total | 0.212s 1er token | CPU 205.5%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 3.959s, 1.26 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.571s, 3.11 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.483s, 3.22 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 3.358s, 3.57 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 1.879s, 2.13 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.34s, 3.69 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.266s, 2.65 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 3.503s, 3.43 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 4.37s, 3.43 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 5.314s, 3.95 tok/s)
+  │
+  ├─ n_threads = 3
+  │  Params: n_ctx=256, threads=3, max_tokens=80
+  │  Carga: 1.05s | RAM carga: 625.6 MB | RAM pico: 629.0 MB
+  │  Promedios: 2.65 tok/s | 3.907s total | 0.247s 1er token | CPU 225.6%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 4.138s, 1.21 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 2.851s, 2.81 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 2.829s, 2.83 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 4.183s, 2.87 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.139s, 1.87 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 4.997s, 3.2 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 2.276s, 2.64 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 4.199s, 2.86 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 5.088s, 2.95 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 6.371s, 3.3 tok/s)
+  │
+  ├─ n_threads = 4
+  │  Params: n_ctx=256, threads=4, max_tokens=80
+  │  Carga: 1.04s | RAM carga: 625.7 MB | RAM pico: 629.1 MB
+  │  Promedios: 1.81 tok/s | 5.706s total | 0.396s 1er token | CPU 228.6%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "14:00"
+  │       (5 tok, 5.141s, 0.97 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Estoy llamado Eres Ana."
+  │       (8 tok, 4.412s, 1.81 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "No tengo la capacidad de ver objetos."
+  │       (8 tok, 4.329s, 1.85 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Sí, me diré dónde te encuentras."
+  │       (12 tok, 5.892s, 2.04 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "El cielo."
+  │       (4 tok, 2.593s, 1.54 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "¿Cómo se puede hacer con una sonrisa? Con un sonoro."
+  │       (16 tok, 7.939s, 2.02 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "Hoy es lunes."
+  │       (6 tok, 3.545s, 1.69 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "Me creé por la inteligencia artificial de Anthropic."
+  │       (12 tok, 6.321s, 1.9 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?"
+  │       (15 tok, 7.153s, 2.1 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día."
+  │       (21 tok, 9.734s, 2.16 tok/s)
+  │
+  └─────────────────────────────────────
+
+  ┌─ MODELO: TinyLlama-1.1B (637.8 MB)
+  │
+  ├─ n_threads = 1
+  │  Params: n_ctx=256, threads=1, max_tokens=80
+  │  Carga: 0.39s | RAM carga: 684.6 MB | RAM pico: 774.9 MB
+  │  Promedios: 2.18 tok/s | 26.268s total | 0.4s 1er token | CPU 122.9%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 17.447s, 1.43 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 13.664s, 2.05 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 33.854s, 2.36 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 35.079s, 2.28 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 33.904s, 2.36 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 30.361s, 2.31 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 14.321s, 2.16 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 15.948s, 2.19 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 34.256s, 2.34 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 33.847s, 2.36 tok/s)
+  │
+  ├─ n_threads = 2
+  │  Params: n_ctx=256, threads=2, max_tokens=80
+  │  Carga: 0.3s | RAM carga: 227.9 MB | RAM pico: 774.8 MB
+  │  Promedios: 3.06 tok/s | 18.751s total | 0.261s 1er token | CPU 195.8%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 13.217s, 1.89 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 9.718s, 2.88 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 24.167s, 3.31 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 25.533s, 3.13 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 23.49s, 3.41 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 21.408s, 3.27 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 10.675s, 2.9 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 11.243s, 3.11 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 23.551s, 3.4 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 24.506s, 3.26 tok/s)
+  │
+  ├─ n_threads = 3
+  │  Params: n_ctx=256, threads=3, max_tokens=80
+  │  Carga: 0.32s | RAM carga: 769.5 MB | RAM pico: 774.8 MB
+  │  Promedios: 2.64 tok/s | 21.606s total | 0.307s 1er token | CPU 227.6%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 15.805s, 1.58 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 11.858s, 2.36 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 29.158s, 2.74 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 27.333s, 2.93 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 27.007s, 2.96 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 25.313s, 2.77 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 12.54s, 2.47 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 13.11s, 2.67 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 27.232s, 2.94 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 26.705s, 3.0 tok/s)
+  │
+  ├─ n_threads = 4
+  │  Params: n_ctx=256, threads=4, max_tokens=80
+  │  Carga: 0.32s | RAM carga: 769.5 MB | RAM pico: 774.6 MB
+  │  Promedios: 1.88 tok/s | 30.546s total | 0.484s 1er token | CPU 243.0%
+  │
+  │  Respuestas:
+  │    P: "qué hora es"
+  │    R: "El horario de la noche es de 10:00 p.m. A partir de este momento."
+  │       (25 tok, 19.05s, 1.31 tok/s)
+  │
+  │    P: "cómo te llamas"
+  │    R: "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras."
+  │       (28 tok, 15.511s, 1.81 tok/s)
+  │
+  │    P: "cuántos objetos ves"
+  │    R: "El número de objetos que veo es:
+
+1. Un vehículo automotor.
+2. Una bicicleta.
+3. Un coche.
+4. Un avión.
+5. Un tren.
+6. Un barco.
+7. Un aeropuerto.
+8. Un edificio.
+9. Un museo.
+1"
+  │       (80 tok, 39.017s, 2.05 tok/s)
+  │
+  │    P: "llévame a la cocina"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:
+
+¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C"
+  │       (80 tok, 39.327s, 2.03 tok/s)
+  │
+  │    P: "qué hay delante de ti"
+  │    R: "Elante de ti es una frase que significa "delante de ti". En español, la frase puede traducirse como:
+
+"En el frente de ti".
+
+La frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,"
+  │       (80 tok, 42.578s, 1.88 tok/s)
+  │
+  │    P: "dime un chiste corto"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Respuesta:
+
+Eres una chica corta y sencilla,
+Un robot asiostenés, ¿no?
+Respondes solo en español,
+Máximo cinco palabras."
+  │       (70 tok, 36.184s, 1.93 tok/s)
+  │
+  │    P: "qué tiempo hace hoy"
+  │    R: "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo."
+  │       (31 tok, 16.767s, 1.85 tok/s)
+  │
+  │    P: "quién te creó"
+  │    R: "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras."
+  │       (35 tok, 18.322s, 1.91 tok/s)
+  │
+  │    P: "estoy perdido ayúdame"
+  │    R: "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.
+
+Ayúdame, ¿no es verdad?
+
+Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,"
+  │       (80 tok, 39.411s, 2.03 tok/s)
+  │
+  │    P: "cuál es tu función"
+  │    R: "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas"
+  │       (80 tok, 39.291s, 2.04 tok/s)
+  │
+  └─────────────────────────────────────
+
+────────────────────────────────────────────────────────────────────────────────
+TABLA RESUMEN: max_tokens
+────────────────────────────────────────────────────────────────────────────────
+Modelo               Valor    Tok/s    Total(s)   1erTok(s)  RAM(MB)  CPU%     Carga(s)
+---------------------------------------------------------------------------------------
+Qwen-0.5B            10       2.68     3.069      0.223      613.9    199.7    1.45    
+Qwen-0.5B            20       2.82     3.618      0.215      617.0    197.8    1.08    
+Qwen-0.5B            40       2.75     3.756      0.219      616.8    196.2    1.06    
+Qwen-0.5B            60       2.83     3.666      0.223      617.1    198.3    1.03    
+Qwen-0.5B            80       2.76     3.754      0.211      616.8    195.7    1.1     
+Qwen-0.5B            120      2.83     3.675      0.213      616.7    197.0    1.05    
+
+TinyLlama-1.1B       10       1.8      5.764      0.285      762.5    214.5    0.73    
+TinyLlama-1.1B       20       2.38     8.593      0.291      762.5    201.9    0.32    
+TinyLlama-1.1B       40       2.74     13.18      0.291      762.4    192.4    0.32    
+TinyLlama-1.1B       60       3.0      15.797     0.26       762.2    196.6    0.31    
+TinyLlama-1.1B       80       3.14     18.248     0.266      762.2    200.1    0.3     
+TinyLlama-1.1B       120      3.12     24.042     0.263      762.5    194.5    0.3     
+
+
+────────────────────────────────────────────────────────────────────────────────
+TABLA RESUMEN: n_ctx
+────────────────────────────────────────────────────────────────────────────────
+Modelo               Valor    Tok/s    Total(s)   1erTok(s)  RAM(MB)  CPU%     Carga(s)
+---------------------------------------------------------------------------------------
+Qwen-0.5B            128      3.13     3.308      0.206      616.2    211.7    1.04    
+Qwen-0.5B            192      2.97     3.486      0.207      616.2    203.9    1.05    
+Qwen-0.5B            256      2.78     3.716      0.239      616.5    193.9    1.03    
+Qwen-0.5B            384      2.77     3.735      0.221      618.0    194.5    1.07    
+Qwen-0.5B            512      3.11     3.359      0.202      624.3    207.3    1.16    
+
+TinyLlama-1.1B       128      2.96     17.967     0.279      769.8    194.1    0.71    
+TinyLlama-1.1B       192      3.0      19.053     0.271      770.3    194.3    0.33    
+TinyLlama-1.1B       256      2.94     19.501     0.279      770.3    192.3    0.31    
+TinyLlama-1.1B       384      2.9      19.636     0.278      772.1    191.3    0.3     
+TinyLlama-1.1B       512      3.01     19.012     0.268      774.8    196.2    0.31    
+
+
+────────────────────────────────────────────────────────────────────────────────
+TABLA RESUMEN: n_threads
+────────────────────────────────────────────────────────────────────────────────
+Modelo               Valor    Tok/s    Total(s)   1erTok(s)  RAM(MB)  CPU%     Carga(s)
+---------------------------------------------------------------------------------------
+Qwen-0.5B            1        2.52     4.099      0.285      628.8    150.7    1.12    
+Qwen-0.5B            2        3.04     3.404      0.212      628.9    205.5    1.05    
+Qwen-0.5B            3        2.65     3.907      0.247      629.0    225.6    1.05    
+Qwen-0.5B            4        1.81     5.706      0.396      629.1    228.6    1.04    
+
+TinyLlama-1.1B       1        2.18     26.268     0.4        774.9    122.9    0.39    
+TinyLlama-1.1B       2        3.06     18.751     0.261      774.8    195.8    0.3     
+TinyLlama-1.1B       3        2.64     21.606     0.307      774.8    227.6    0.32    
+TinyLlama-1.1B       4        1.88     30.546     0.484      774.6    243.0    0.32    
+
+
+================================================================================
+ANÁLISIS PIPELINE END-TO-END: STT → LLM → TTS
+================================================================================
+
+Combinaciones analizadas (tiempos estimados de cada etapa):
+
+Combinación                         STT(s)   LLM(s)   TTS(s)   Total(s)  RAM tot 
+---------------------------------------------------------------------------------
+vosk + Qwen-0.5B + piper            1.90     3.75     0.00     5.65      1206    
+vosk + Qwen-0.5B + pyttsx3 (espeak) 1.90     3.75     0.01     5.67      1082    
+faster-whisper + Qwen-0.5B + piper  15.31    3.75     0.00     19.06     1278    
+faster-whisper + Qwen-0.5B + pyttsx3 (espeak) 15.31    3.75     0.01     19.07     1153    
+vosk + TinyLlama-1.1B + piper       1.90     18.25    0.00     20.15     1352    
+vosk + TinyLlama-1.1B + pyttsx3 (espeak) 1.90     18.25    0.01     20.16     1227    
+faster-whisper + TinyLlama-1.1B + piper 15.31    18.25    0.00     33.56     1423    
+faster-whisper + TinyLlama-1.1B + pyttsx3 (espeak) 15.31    18.25    0.01     33.57     1298    
+
+NOTA: Los tiempos STT y TTS son promedios de los benchmarks individuales.
+      El tiempo LLM corresponde a max_tokens=80, n_ctx=256, n_threads=2.
+      RAM total es la suma de picos individuales (en la práctica pueden
+      coexistir parcialmente en memoria compartida).
+
+================================================================================
+OBSERVACIONES AUTOMÁTICAS
+================================================================================
+
+  - Modelo más rápido (tok/s): TinyLlama-1.1B (3.14 tok/s)
+  - Menor latencia primer token: Qwen-0.5B (0.211s)
+
+  Escalabilidad con hilos:
+    Qwen-0.5B: 2.52 → 1.81 tok/s (×0.72 con 4 hilos vs 1)
+    TinyLlama-1.1B: 2.18 → 1.88 tok/s (×0.86 con 4 hilos vs 1)
+
+  - Pipeline más rápido: vosk + Qwen-0.5B + piper (5.7s total)
+
+────────────────────────────────────────────────────────────────────────────────
+Fin del informe
+Generado: 2026-03-22T20:56:43.099516

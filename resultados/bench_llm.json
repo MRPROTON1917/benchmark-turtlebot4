@@ -1,0 +1,116 @@
+{
+  "timestamp": "2026-03-22T19:33:06.536262",
+  "hardware": {
+    "plataforma": "aarch64",
+    "cpu_cores": 4,
+    "ram_total_mb": 3789.8,
+    "ram_disponible_mb": 2098.4,
+    "sistema": "Linux-5.15.0-1093-raspi-aarch64-with-glibc2.35"
+  },
+  "parametros": {
+    "n_ctx": 256,
+    "n_threads": 2,
+    "max_tokens": 80,
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1
+  },
+  "modo": "quick",
+  "resultados": [
+    {
+      "modelo": "Qwen2.5-0.5B (Q5_K_M)",
+      "archivo": "qwen2.5-0.5b-instruct-q5_k_m.gguf",
+      "archivo_mb": 498.0,
+      "tipo": "chat",
+      "tiempo_carga_s": 12.67,
+      "ram_carga_mb": 587.6,
+      "prompts": [
+        {
+          "prompt": "qué hora es",
+          "respuesta": "14:00",
+          "tokens_generados": 5,
+          "tiempo_total_s": 3.365,
+          "latencia_primer_token_s": 0.175,
+          "tokens_por_segundo": 1.49,
+          "ram_pico_mb": 589.4,
+          "cpu_pct": 287.3
+        },
+        {
+          "prompt": "cómo te llamas",
+          "respuesta": "Estoy llamado Eres Ana.",
+          "tokens_generados": 8,
+          "tiempo_total_s": 2.017,
+          "latencia_primer_token_s": 0.175,
+          "tokens_por_segundo": 3.97,
+          "ram_pico_mb": 589.4,
+          "cpu_pct": 235.9
+        },
+        {
+          "prompt": "cuántos objetos ves",
+          "respuesta": "No tengo la capacidad de ver objetos.",
+          "tokens_generados": 8,
+          "tiempo_total_s": 2.21,
+          "latencia_primer_token_s": 0.175,
+          "tokens_por_segundo": 3.62,
+          "ram_pico_mb": 589.5,
+          "cpu_pct": 235.7
+        }
+      ],
+      "promedios": {
+        "tiempo_total_s": 2.531,
+        "latencia_primer_token_s": 0.175,
+        "tokens_por_segundo": 3.03,
+        "ram_pico_mb": 589.5,
+        "cpu_pct": 253.0
+      }
+    },
+    {
+      "modelo": "TinyLlama-1.1B (Q4_K_M)",
+      "archivo": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+      "archivo_mb": 637.8,
+      "tipo": "chat",
+      "tiempo_carga_s": 15.08,
+      "ram_carga_mb": 722.6,
+      "prompts": [
+        {
+          "prompt": "qué hora es",
+          "respuesta": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+          "tokens_generados": 25,
+          "tiempo_total_s": 11.668,
+          "latencia_primer_token_s": 0.237,
+          "tokens_por_segundo": 2.14,
+          "ram_pico_mb": 731.5,
+          "cpu_pct": 261.4
+        },
+        {
+          "prompt": "cómo te llamas",
+          "respuesta": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+          "tokens_generados": 28,
+          "tiempo_total_s": 8.284,
+          "latencia_primer_token_s": 0.229,
+          "tokens_por_segundo": 3.38,
+          "ram_pico_mb": 731.5,
+          "cpu_pct": 223.9
+        },
+        {
+          "prompt": "cuántos objetos ves",
+          "respuesta": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+          "tokens_generados": 80,
+          "tiempo_total_s": 19.942,
+          "latencia_primer_token_s": 0.233,
+          "tokens_por_segundo": 4.01,
+          "ram_pico_mb": 731.6,
+          "cpu_pct": 208.2
+        }
+      ],
+      "promedios": {
+        "tiempo_total_s": 13.298,
+        "latencia_primer_token_s": 0.233,
+        "tokens_por_segundo": 3.18,
+        "ram_pico_mb": 731.6,
+        "cpu_pct": 231.2
+      }
+    }
+  ]
+}

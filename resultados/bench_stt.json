@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-03-22T19:34:19.088336",
+  "hardware": {
+    "plataforma": "aarch64",
+    "cpu_cores": 4,
+    "ram_total_mb": 3789.8
+  },
+  "modo": "quick",
+  "num_clips": 3,
+  "resultados": [
+    {
+      "motor": "faster-whisper",
+      "config": "tiny, int8, beam_size=1",
+      "tiempo_carga_s": 4.5,
+      "ram_carga_mb": 440.7,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "Y ahora vamos a hacer algoante.",
+          "wer": 1.5,
+          "tiempo_transcripcion_s": 35.07,
+          "rtf": 19.071,
+          "ram_pico_mb": 503.8,
+          "cpu_pct": 266.9
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_transcripcion_s": 6.586,
+          "rtf": 4.278,
+          "ram_pico_mb": 517.2,
+          "cpu_pct": 261.4
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que vés de lámpe de bí.",
+          "wer": 0.6,
+          "tiempo_transcripcion_s": 4.264,
+          "rtf": 2.55,
+          "ram_pico_mb": 517.2,
+          "cpu_pct": 258.7
+        }
+      ],
+      "promedios": {
+        "wer": 1.033,
+        "tiempo_transcripcion_s": 15.307,
+        "rtf": 8.633,
+        "ram_pico_mb": 517.2,
+        "cpu_pct": 262.3
+      }
+    },
+    {
+      "motor": "vosk",
+      "config": "vosk-model-small-es-0.42",
+      "tiempo_carga_s": 2.22,
+      "ram_carga_mb": 410.5,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_transcripcion_s": 2.42,
+          "rtf": 1.316,
+          "ram_pico_mb": 443.4,
+          "cpu_pct": 99.5
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_transcripcion_s": 1.371,
+          "rtf": 0.891,
+          "ram_pico_mb": 445.8,
+          "cpu_pct": 100.6
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "igualmente",
+          "wer": 1.0,
+          "tiempo_transcripcion_s": 1.906,
+          "rtf": 1.14,
+          "ram_pico_mb": 446.0,
+          "cpu_pct": 99.7
+        }
+      ],
+      "promedios": {
+        "wer": 1.0,
+        "tiempo_transcripcion_s": 1.899,
+        "rtf": 1.116,
+        "ram_pico_mb": 446.0,
+        "cpu_pct": 99.9
+      }
+    }
+  ]
+}

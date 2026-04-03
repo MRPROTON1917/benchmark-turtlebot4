@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-03-22T19:34:28.080757",
+  "hardware": {
+    "plataforma": "aarch64",
+    "cpu_cores": 4,
+    "ram_total_mb": 3789.8
+  },
+  "modo": "quick",
+  "num_frases": 3,
+  "resultados": [
+    {
+      "motor": "pyttsx3 (espeak)",
+      "config": "rate=160, spanish",
+      "tiempo_carga_s": 0.34,
+      "ram_carga_mb": 18.0,
+      "voz": "Spanish (Spain)",
+      "frases": [
+        {
+          "frase": "Entendido, avanzando.",
+          "tiempo_sintesis_s": 0.015,
+          "duracion_audio_s": 1.86,
+          "rtf": 0.008,
+          "ram_pico_mb": 18.5,
+          "cpu_pct": 60.3,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/pyttsx3/frase_00.wav"
+        },
+        {
+          "frase": "Veo una persona y una silla.",
+          "tiempo_sintesis_s": 0.011,
+          "duracion_audio_s": 2.02,
+          "rtf": 0.005,
+          "ram_pico_mb": 18.7,
+          "cpu_pct": 90.1,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/pyttsx3/frase_01.wav"
+        },
+        {
+          "frase": "No entiendo, repite por favor.",
+          "tiempo_sintesis_s": 0.01,
+          "duracion_audio_s": 2.35,
+          "rtf": 0.004,
+          "ram_pico_mb": 18.7,
+          "cpu_pct": 0.0,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/pyttsx3/frase_02.wav"
+        }
+      ],
+      "promedios": {
+        "tiempo_sintesis_s": 0.012,
+        "rtf": 0.006,
+        "ram_pico_mb": 18.7,
+        "cpu_pct": 50.1
+      }
+    },
+    {
+      "motor": "piper",
+      "config": "es_ES-davefx-medium.onnx",
+      "tiempo_carga_s": 5.36,
+      "ram_carga_mb": 143.5,
+      "frases": [
+        {
+          "frase": "Entendido, avanzando.",
+          "tiempo_sintesis_s": 0.001,
+          "duracion_audio_s": 0.0,
+          "rtf": 0,
+          "ram_pico_mb": 143.6,
+          "cpu_pct": 0.0,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/piper/frase_00.wav"
+        },
+        {
+          "frase": "Veo una persona y una silla.",
+          "tiempo_sintesis_s": 0.001,
+          "duracion_audio_s": 0.0,
+          "rtf": 0,
+          "ram_pico_mb": 143.6,
+          "cpu_pct": 840.0,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/piper/frase_01.wav"
+        },
+        {
+          "frase": "No entiendo, repite por favor.",
+          "tiempo_sintesis_s": 0.001,
+          "duracion_audio_s": 0.0,
+          "rtf": 0,
+          "ram_pico_mb": 143.6,
+          "cpu_pct": 0.0,
+          "wav_path": "/home/ubuntu/asistente_turtlebot4/src/voice_controlled_turtlebot/voice_controlled_turtlebot/comparativa/resultados/piper/frase_02.wav"
+        }
+      ],
+      "promedios": {
+        "tiempo_sintesis_s": 0.001,
+        "rtf": 0.0,
+        "ram_pico_mb": 143.6,
+        "cpu_pct": 280.0
+      }
+    }
+  ]
+}

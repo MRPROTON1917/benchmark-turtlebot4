@@ -1,0 +1,3732 @@
+{
+  "timestamp": "2026-03-22T20:56:43.101917",
+  "hardware": {
+    "plataforma": "aarch64",
+    "cpu_cores": 4,
+    "ram_total_mb": 3789.8,
+    "ram_disponible_mb": 1501.5,
+    "sistema": "Linux-5.15.0-1093-raspi-aarch64-with-glibc2.35"
+  },
+  "modo": "completo",
+  "num_prompts": 10,
+  "escenarios": {
+    "max_tokens": {
+      "config": {
+        "variable": "max_tokens",
+        "valores": [
+          10,
+          20,
+          40,
+          60,
+          80,
+          120
+        ],
+        "fijos": {
+          "n_ctx": 256,
+          "n_threads": 2
+        },
+        "titulo": "Impacto de max_tokens en rendimiento",
+        "xlabel": "max_tokens"
+      },
+      "resultados": [
+        {
+          "modelo": "Qwen2.5-0.5B",
+          "nombre_corto": "Qwen-0.5B",
+          "archivo_mb": 498.0,
+          "puntos": [
+            {
+              "valor": 10,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 10
+              },
+              "tiempo_carga_s": 1.45,
+              "ram_carga_mb": 605.8,
+              "promedio_tps": 2.68,
+              "promedio_t_total": 3.069,
+              "promedio_t_primer_token": 0.223,
+              "promedio_cpu_pct": 199.7,
+              "ram_pico_mb": 613.9,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.399,
+                  "t_primer_token": 0.234,
+                  "tps": 1.14,
+                  "cpu_pct": 230.2,
+                  "ram_pico_mb": 613.7,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 3.226,
+                  "t_primer_token": 0.196,
+                  "tps": 2.48,
+                  "cpu_pct": 185.8,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.789,
+                  "t_primer_token": 0.202,
+                  "tps": 2.87,
+                  "cpu_pct": 199.5,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuent",
+                  "tokens_gen": 10,
+                  "t_total": 2.953,
+                  "t_primer_token": 0.219,
+                  "tps": 3.39,
+                  "cpu_pct": 200.5,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.13,
+                  "t_primer_token": 0.238,
+                  "tps": 1.88,
+                  "cpu_pct": 206.1,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa",
+                  "tokens_gen": 10,
+                  "t_total": 3.264,
+                  "t_primer_token": 0.227,
+                  "tps": 3.06,
+                  "cpu_pct": 197.0,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.496,
+                  "t_primer_token": 0.203,
+                  "tps": 2.4,
+                  "cpu_pct": 198.2,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anth",
+                  "tokens_gen": 10,
+                  "t_total": 3.133,
+                  "t_primer_token": 0.214,
+                  "tps": 3.19,
+                  "cpu_pct": 193.3,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué",
+                  "tokens_gen": 10,
+                  "t_total": 3.227,
+                  "t_primer_token": 0.216,
+                  "tps": 3.1,
+                  "cpu_pct": 199.8,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para",
+                  "tokens_gen": 10,
+                  "t_total": 3.076,
+                  "t_primer_token": 0.277,
+                  "tps": 3.25,
+                  "cpu_pct": 187.0,
+                  "ram_pico_mb": 613.9,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 20,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 20
+              },
+              "tiempo_carga_s": 1.08,
+              "ram_carga_mb": 608.8,
+              "promedio_tps": 2.82,
+              "promedio_t_total": 3.618,
+              "promedio_t_primer_token": 0.215,
+              "promedio_cpu_pct": 197.8,
+              "ram_pico_mb": 617.0,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.187,
+                  "t_primer_token": 0.211,
+                  "tps": 1.19,
+                  "cpu_pct": 239.8,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 3.054,
+                  "t_primer_token": 0.219,
+                  "tps": 2.62,
+                  "cpu_pct": 189.4,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.831,
+                  "t_primer_token": 0.242,
+                  "tps": 2.83,
+                  "cpu_pct": 194.2,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.807,
+                  "t_primer_token": 0.195,
+                  "tps": 3.15,
+                  "cpu_pct": 191.4,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.138,
+                  "t_primer_token": 0.202,
+                  "tps": 1.87,
+                  "cpu_pct": 209.8,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.781,
+                  "t_primer_token": 0.206,
+                  "tps": 3.35,
+                  "cpu_pct": 185.5,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.486,
+                  "t_primer_token": 0.209,
+                  "tps": 2.41,
+                  "cpu_pct": 190.3,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.795,
+                  "t_primer_token": 0.223,
+                  "tps": 3.16,
+                  "cpu_pct": 190.8,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.251,
+                  "t_primer_token": 0.206,
+                  "tps": 3.53,
+                  "cpu_pct": 198.8,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día",
+                  "tokens_gen": 20,
+                  "t_total": 4.85,
+                  "t_primer_token": 0.235,
+                  "tps": 4.12,
+                  "cpu_pct": 188.2,
+                  "ram_pico_mb": 617.0,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 40,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 40
+              },
+              "tiempo_carga_s": 1.06,
+              "ram_carga_mb": 613.6,
+              "promedio_tps": 2.75,
+              "promedio_t_total": 3.756,
+              "promedio_t_primer_token": 0.219,
+              "promedio_cpu_pct": 196.2,
+              "ram_pico_mb": 616.8,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.289,
+                  "t_primer_token": 0.206,
+                  "tps": 1.17,
+                  "cpu_pct": 235.5,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.994,
+                  "t_primer_token": 0.237,
+                  "tps": 2.67,
+                  "cpu_pct": 192.1,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.961,
+                  "t_primer_token": 0.235,
+                  "tps": 2.7,
+                  "cpu_pct": 192.7,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.711,
+                  "t_primer_token": 0.242,
+                  "tps": 3.23,
+                  "cpu_pct": 194.5,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.113,
+                  "t_primer_token": 0.207,
+                  "tps": 1.89,
+                  "cpu_pct": 211.6,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.78,
+                  "t_primer_token": 0.208,
+                  "tps": 3.35,
+                  "cpu_pct": 187.6,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.493,
+                  "t_primer_token": 0.204,
+                  "tps": 2.41,
+                  "cpu_pct": 193.1,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.774,
+                  "t_primer_token": 0.223,
+                  "tps": 3.18,
+                  "cpu_pct": 187.6,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.545,
+                  "t_primer_token": 0.228,
+                  "tps": 3.3,
+                  "cpu_pct": 189.8,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.896,
+                  "t_primer_token": 0.198,
+                  "tps": 3.56,
+                  "cpu_pct": 177.5,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 60,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 60
+              },
+              "tiempo_carga_s": 1.03,
+              "ram_carga_mb": 613.6,
+              "promedio_tps": 2.83,
+              "promedio_t_total": 3.666,
+              "promedio_t_primer_token": 0.223,
+              "promedio_cpu_pct": 198.3,
+              "ram_pico_mb": 617.1,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 3.765,
+                  "t_primer_token": 0.18,
+                  "tps": 1.33,
+                  "cpu_pct": 256.0,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.496,
+                  "t_primer_token": 0.253,
+                  "tps": 3.2,
+                  "cpu_pct": 206.9,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.825,
+                  "t_primer_token": 0.195,
+                  "tps": 2.83,
+                  "cpu_pct": 195.0,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.64,
+                  "t_primer_token": 0.234,
+                  "tps": 3.3,
+                  "cpu_pct": 193.1,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.963,
+                  "t_primer_token": 0.199,
+                  "tps": 2.04,
+                  "cpu_pct": 213.6,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.537,
+                  "t_primer_token": 0.229,
+                  "tps": 3.53,
+                  "cpu_pct": 186.5,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.486,
+                  "t_primer_token": 0.206,
+                  "tps": 2.41,
+                  "cpu_pct": 192.8,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.761,
+                  "t_primer_token": 0.306,
+                  "tps": 3.19,
+                  "cpu_pct": 188.3,
+                  "ram_pico_mb": 616.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 5.512,
+                  "t_primer_token": 0.24,
+                  "tps": 2.72,
+                  "cpu_pct": 170.2,
+                  "ram_pico_mb": 617.1,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.676,
+                  "t_primer_token": 0.184,
+                  "tps": 3.7,
+                  "cpu_pct": 181.0,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 80,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.1,
+              "ram_carga_mb": 432.9,
+              "promedio_tps": 2.76,
+              "promedio_t_total": 3.754,
+              "promedio_t_primer_token": 0.211,
+              "promedio_cpu_pct": 195.7,
+              "ram_pico_mb": 616.8,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 3.938,
+                  "t_primer_token": 0.21,
+                  "tps": 1.27,
+                  "cpu_pct": 251.1,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.556,
+                  "t_primer_token": 0.207,
+                  "tps": 3.13,
+                  "cpu_pct": 204.8,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.817,
+                  "t_primer_token": 0.213,
+                  "tps": 2.84,
+                  "cpu_pct": 197.6,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.913,
+                  "t_primer_token": 0.201,
+                  "tps": 3.07,
+                  "cpu_pct": 186.9,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.078,
+                  "t_primer_token": 0.214,
+                  "tps": 1.92,
+                  "cpu_pct": 201.9,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.744,
+                  "t_primer_token": 0.221,
+                  "tps": 3.37,
+                  "cpu_pct": 187.0,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.315,
+                  "t_primer_token": 0.21,
+                  "tps": 2.59,
+                  "cpu_pct": 198.8,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 4.147,
+                  "t_primer_token": 0.236,
+                  "tps": 2.89,
+                  "cpu_pct": 172.9,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.665,
+                  "t_primer_token": 0.195,
+                  "tps": 3.22,
+                  "cpu_pct": 188.9,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 6.368,
+                  "t_primer_token": 0.205,
+                  "tps": 3.3,
+                  "cpu_pct": 167.5,
+                  "ram_pico_mb": 616.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 120,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 120
+              },
+              "tiempo_carga_s": 1.05,
+              "ram_carga_mb": 613.5,
+              "promedio_tps": 2.83,
+              "promedio_t_total": 3.675,
+              "promedio_t_primer_token": 0.213,
+              "promedio_cpu_pct": 197.0,
+              "ram_pico_mb": 616.7,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.441,
+                  "t_primer_token": 0.211,
+                  "tps": 1.13,
+                  "cpu_pct": 228.7,
+                  "ram_pico_mb": 616.7,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.957,
+                  "t_primer_token": 0.228,
+                  "tps": 2.71,
+                  "cpu_pct": 189.0,
+                  "ram_pico_mb": 616.3,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.781,
+                  "t_primer_token": 0.206,
+                  "tps": 2.88,
+                  "cpu_pct": 201.2,
+                  "ram_pico_mb": 616.3,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.687,
+                  "t_primer_token": 0.194,
+                  "tps": 3.25,
+                  "cpu_pct": 197.3,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.825,
+                  "t_primer_token": 0.199,
+                  "tps": 2.19,
+                  "cpu_pct": 219.8,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.55,
+                  "t_primer_token": 0.237,
+                  "tps": 3.52,
+                  "cpu_pct": 186.5,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.512,
+                  "t_primer_token": 0.218,
+                  "tps": 2.39,
+                  "cpu_pct": 188.3,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.707,
+                  "t_primer_token": 0.203,
+                  "tps": 3.24,
+                  "cpu_pct": 190.2,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.536,
+                  "t_primer_token": 0.203,
+                  "tps": 3.31,
+                  "cpu_pct": 191.0,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.75,
+                  "t_primer_token": 0.233,
+                  "tps": 3.65,
+                  "cpu_pct": 178.1,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "modelo": "TinyLlama-1.1B",
+          "nombre_corto": "TinyLlama-1.1B",
+          "archivo_mb": 637.8,
+          "puntos": [
+            {
+              "valor": 10,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 10
+              },
+              "tiempo_carga_s": 0.73,
+              "ram_carga_mb": 757.0,
+              "promedio_tps": 1.8,
+              "promedio_t_total": 5.764,
+              "promedio_t_primer_token": 0.285,
+              "promedio_cpu_pct": 214.5,
+              "ram_pico_mb": 762.5,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de",
+                  "tokens_gen": 10,
+                  "t_total": 9.948,
+                  "t_primer_token": 0.262,
+                  "tps": 1.01,
+                  "cpu_pct": 244.5,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asi",
+                  "tokens_gen": 10,
+                  "t_total": 4.854,
+                  "t_primer_token": 0.244,
+                  "tps": 2.06,
+                  "cpu_pct": 221.8,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:",
+                  "tokens_gen": 10,
+                  "t_total": 4.999,
+                  "t_primer_token": 0.277,
+                  "tps": 2.0,
+                  "cpu_pct": 216.8,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente.",
+                  "tokens_gen": 10,
+                  "t_total": 5.616,
+                  "t_primer_token": 0.301,
+                  "tps": 1.78,
+                  "cpu_pct": 211.0,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa",
+                  "tokens_gen": 10,
+                  "t_total": 5.373,
+                  "t_primer_token": 0.283,
+                  "tps": 1.86,
+                  "cpu_pct": 207.9,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente.",
+                  "tokens_gen": 10,
+                  "t_total": 5.261,
+                  "t_primer_token": 0.359,
+                  "tps": 1.9,
+                  "cpu_pct": 211.2,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12",
+                  "tokens_gen": 10,
+                  "t_total": 5.171,
+                  "t_primer_token": 0.296,
+                  "tps": 1.93,
+                  "cpu_pct": 207.4,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia",
+                  "tokens_gen": 10,
+                  "t_total": 5.19,
+                  "t_primer_token": 0.275,
+                  "tps": 1.93,
+                  "cpu_pct": 209.9,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente.",
+                  "tokens_gen": 10,
+                  "t_total": 5.606,
+                  "t_primer_token": 0.283,
+                  "tps": 1.78,
+                  "cpu_pct": 210.7,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la represent",
+                  "tokens_gen": 10,
+                  "t_total": 5.621,
+                  "t_primer_token": 0.275,
+                  "tps": 1.78,
+                  "cpu_pct": 203.8,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 20,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 20
+              },
+              "tiempo_carga_s": 0.32,
+              "ram_carga_mb": 757.0,
+              "promedio_tps": 2.38,
+              "promedio_t_total": 8.593,
+              "promedio_t_primer_token": 0.291,
+              "promedio_cpu_pct": 201.9,
+              "ram_pico_mb": 762.5,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A",
+                  "tokens_gen": 20,
+                  "t_total": 12.83,
+                  "t_primer_token": 0.27,
+                  "tps": 1.56,
+                  "cpu_pct": 231.4,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español",
+                  "tokens_gen": 20,
+                  "t_total": 8.189,
+                  "t_primer_token": 0.274,
+                  "tps": 2.44,
+                  "cpu_pct": 197.3,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor",
+                  "tokens_gen": 20,
+                  "t_total": 8.357,
+                  "t_primer_token": 0.271,
+                  "tps": 2.39,
+                  "cpu_pct": 193.4,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo",
+                  "tokens_gen": 20,
+                  "t_total": 8.737,
+                  "t_primer_token": 0.293,
+                  "tps": 2.29,
+                  "cpu_pct": 197.5,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la",
+                  "tokens_gen": 20,
+                  "t_total": 7.942,
+                  "t_primer_token": 0.28,
+                  "tps": 2.52,
+                  "cpu_pct": 199.1,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo",
+                  "tokens_gen": 20,
+                  "t_total": 8.321,
+                  "t_primer_token": 0.376,
+                  "tps": 2.4,
+                  "cpu_pct": 196.3,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo hor",
+                  "tokens_gen": 20,
+                  "t_total": 7.452,
+                  "t_primer_token": 0.245,
+                  "tps": 2.68,
+                  "cpu_pct": 205.9,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado.",
+                  "tokens_gen": 20,
+                  "t_total": 7.437,
+                  "t_primer_token": 0.272,
+                  "tps": 2.69,
+                  "cpu_pct": 205.3,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo",
+                  "tokens_gen": 20,
+                  "t_total": 8.589,
+                  "t_primer_token": 0.34,
+                  "tps": 2.33,
+                  "cpu_pct": 196.4,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los",
+                  "tokens_gen": 20,
+                  "t_total": 8.08,
+                  "t_primer_token": 0.287,
+                  "tps": 2.48,
+                  "cpu_pct": 196.7,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 40,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 40
+              },
+              "tiempo_carga_s": 0.32,
+              "ram_carga_mb": 757.0,
+              "promedio_tps": 2.74,
+              "promedio_t_total": 13.18,
+              "promedio_t_primer_token": 0.291,
+              "promedio_cpu_pct": 192.4,
+              "ram_pico_mb": 762.4,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 15.147,
+                  "t_primer_token": 0.339,
+                  "tps": 1.65,
+                  "cpu_pct": 217.2,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.342,
+                  "t_primer_token": 0.234,
+                  "tps": 2.71,
+                  "cpu_pct": 194.6,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4.",
+                  "tokens_gen": 40,
+                  "t_total": 13.878,
+                  "t_primer_token": 0.346,
+                  "tps": 2.88,
+                  "cpu_pct": 186.4,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo",
+                  "tokens_gen": 40,
+                  "t_total": 13.882,
+                  "t_primer_token": 0.282,
+                  "tps": 2.88,
+                  "cpu_pct": 190.3,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa fr",
+                  "tokens_gen": 40,
+                  "t_total": 13.799,
+                  "t_primer_token": 0.29,
+                  "tps": 2.9,
+                  "cpu_pct": 186.9,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y",
+                  "tokens_gen": 40,
+                  "t_total": 13.325,
+                  "t_primer_token": 0.269,
+                  "tps": 3.0,
+                  "cpu_pct": 192.9,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 11.688,
+                  "t_primer_token": 0.277,
+                  "tps": 2.65,
+                  "cpu_pct": 185.6,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 12.214,
+                  "t_primer_token": 0.273,
+                  "tps": 2.87,
+                  "cpu_pct": 190.2,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?",
+                  "tokens_gen": 40,
+                  "t_total": 14.225,
+                  "t_primer_token": 0.273,
+                  "tps": 2.81,
+                  "cpu_pct": 188.4,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los rob",
+                  "tokens_gen": 40,
+                  "t_total": 13.296,
+                  "t_primer_token": 0.325,
+                  "tps": 3.01,
+                  "cpu_pct": 191.2,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 60,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 60
+              },
+              "tiempo_carga_s": 0.31,
+              "ram_carga_mb": 215.6,
+              "promedio_tps": 3.0,
+              "promedio_t_total": 15.797,
+              "promedio_t_primer_token": 0.26,
+              "promedio_cpu_pct": 196.6,
+              "ram_pico_mb": 762.2,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 14.99,
+                  "t_primer_token": 0.271,
+                  "tps": 1.67,
+                  "cpu_pct": 221.7,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.624,
+                  "t_primer_token": 0.29,
+                  "tps": 2.64,
+                  "cpu_pct": 192.9,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7.",
+                  "tokens_gen": 60,
+                  "t_total": 19.033,
+                  "t_primer_token": 0.256,
+                  "tps": 3.15,
+                  "cpu_pct": 186.9,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la co",
+                  "tokens_gen": 60,
+                  "t_total": 20.14,
+                  "t_primer_token": 0.258,
+                  "tps": 2.98,
+                  "cpu_pct": 182.7,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el",
+                  "tokens_gen": 60,
+                  "t_total": 18.473,
+                  "t_primer_token": 0.255,
+                  "tps": 3.25,
+                  "cpu_pct": 190.1,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en",
+                  "tokens_gen": 60,
+                  "t_total": 17.613,
+                  "t_primer_token": 0.249,
+                  "tps": 3.41,
+                  "cpu_pct": 196.6,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.362,
+                  "t_primer_token": 0.267,
+                  "tps": 2.99,
+                  "cpu_pct": 202.1,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.268,
+                  "t_primer_token": 0.251,
+                  "tps": 3.11,
+                  "cpu_pct": 201.0,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 60,
+                  "t_total": 17.839,
+                  "t_primer_token": 0.241,
+                  "tps": 3.36,
+                  "cpu_pct": 196.4,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos",
+                  "tokens_gen": 60,
+                  "t_total": 17.625,
+                  "t_primer_token": 0.257,
+                  "tps": 3.4,
+                  "cpu_pct": 195.5,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 80,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.3,
+              "ram_carga_mb": 186.6,
+              "promedio_tps": 3.14,
+              "promedio_t_total": 18.248,
+              "promedio_t_primer_token": 0.266,
+              "promedio_cpu_pct": 200.1,
+              "ram_pico_mb": 762.2,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 13.608,
+                  "t_primer_token": 0.269,
+                  "tps": 1.84,
+                  "cpu_pct": 238.4,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 9.55,
+                  "t_primer_token": 0.272,
+                  "tps": 2.93,
+                  "cpu_pct": 205.8,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 23.105,
+                  "t_primer_token": 0.289,
+                  "tps": 3.46,
+                  "cpu_pct": 190.8,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 23.088,
+                  "t_primer_token": 0.246,
+                  "tps": 3.46,
+                  "cpu_pct": 194.2,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 23.977,
+                  "t_primer_token": 0.275,
+                  "tps": 3.34,
+                  "cpu_pct": 188.2,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 20.479,
+                  "t_primer_token": 0.246,
+                  "tps": 3.42,
+                  "cpu_pct": 196.6,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.149,
+                  "t_primer_token": 0.261,
+                  "tps": 3.05,
+                  "cpu_pct": 204.6,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.219,
+                  "t_primer_token": 0.266,
+                  "tps": 3.12,
+                  "cpu_pct": 201.7,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 23.445,
+                  "t_primer_token": 0.259,
+                  "tps": 3.41,
+                  "cpu_pct": 193.5,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 23.858,
+                  "t_primer_token": 0.272,
+                  "tps": 3.35,
+                  "cpu_pct": 187.6,
+                  "ram_pico_mb": 762.2,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 120,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 120
+              },
+              "tiempo_carga_s": 0.3,
+              "ram_carga_mb": 182.4,
+              "promedio_tps": 3.12,
+              "promedio_t_total": 24.042,
+              "promedio_t_primer_token": 0.263,
+              "promedio_cpu_pct": 194.5,
+              "ram_pico_mb": 762.5,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 14.351,
+                  "t_primer_token": 0.264,
+                  "tps": 1.74,
+                  "cpu_pct": 227.4,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.267,
+                  "t_primer_token": 0.301,
+                  "tps": 2.73,
+                  "cpu_pct": 197.4,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n10. Un parque.\n11. Una ciudad.\n12. Un puente.\n13. Un cementerio.\n14. Un campo de golf.",
+                  "tokens_gen": 120,
+                  "t_total": 35.615,
+                  "t_primer_token": 0.273,
+                  "tps": 3.37,
+                  "cpu_pct": 182.3,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿Cómo se llega a una cocinita? ¿Y por qué no puedo volver a casa? ¿Qué es lo que está pasando con mi familia? ¡Oh,",
+                  "tokens_gen": 120,
+                  "t_total": 35.627,
+                  "t_primer_token": 0.265,
+                  "tps": 3.37,
+                  "cpu_pct": 183.0,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa, puedo decir \"Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras. Elante de ti\".\n\nEn este caso,",
+                  "tokens_gen": 120,
+                  "t_total": 33.035,
+                  "t_primer_token": 0.273,
+                  "tps": 3.63,
+                  "cpu_pct": 190.3,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 21.298,
+                  "t_primer_token": 0.251,
+                  "tps": 3.29,
+                  "cpu_pct": 189.0,
+                  "ram_pico_mb": 762.3,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.292,
+                  "t_primer_token": 0.241,
+                  "tps": 3.01,
+                  "cpu_pct": 201.2,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.304,
+                  "t_primer_token": 0.263,
+                  "tps": 3.1,
+                  "cpu_pct": 200.3,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 120,
+                  "t_total": 33.818,
+                  "t_primer_token": 0.239,
+                  "tps": 3.55,
+                  "cpu_pct": 189.3,
+                  "ram_pico_mb": 762.4,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas.\n\nEn el mundo de los robots asistenes, Eres Ana es la primera persona en tener una personalidad y experiencias propias. Su inteligencia y habilidad",
+                  "tokens_gen": 120,
+                  "t_total": 34.814,
+                  "t_primer_token": 0.261,
+                  "tps": 3.45,
+                  "cpu_pct": 184.8,
+                  "ram_pico_mb": 762.5,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "n_ctx": {
+      "config": {
+        "variable": "n_ctx",
+        "valores": [
+          128,
+          192,
+          256,
+          384,
+          512
+        ],
+        "fijos": {
+          "max_tokens": 80,
+          "n_threads": 2
+        },
+        "titulo": "Impacto de n_ctx (tamaño contexto) en rendimiento",
+        "xlabel": "n_ctx (tokens de contexto)"
+      },
+      "resultados": [
+        {
+          "modelo": "Qwen2.5-0.5B",
+          "nombre_corto": "Qwen-0.5B",
+          "archivo_mb": 498.0,
+          "puntos": [
+            {
+              "valor": 128,
+              "params": {
+                "n_ctx": 128,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.04,
+              "ram_carga_mb": 613.1,
+              "promedio_tps": 3.13,
+              "promedio_t_total": 3.308,
+              "promedio_t_primer_token": 0.206,
+              "promedio_cpu_pct": 211.7,
+              "ram_pico_mb": 616.2,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 3.777,
+                  "t_primer_token": 0.193,
+                  "tps": 1.32,
+                  "cpu_pct": 259.6,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.496,
+                  "t_primer_token": 0.196,
+                  "tps": 3.2,
+                  "cpu_pct": 209.4,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.416,
+                  "t_primer_token": 0.189,
+                  "tps": 3.31,
+                  "cpu_pct": 215.6,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.323,
+                  "t_primer_token": 0.191,
+                  "tps": 3.61,
+                  "cpu_pct": 205.4,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.819,
+                  "t_primer_token": 0.235,
+                  "tps": 2.2,
+                  "cpu_pct": 227.8,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.116,
+                  "t_primer_token": 0.193,
+                  "tps": 3.89,
+                  "cpu_pct": 204.0,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.103,
+                  "t_primer_token": 0.199,
+                  "tps": 2.85,
+                  "cpu_pct": 213.2,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.457,
+                  "t_primer_token": 0.235,
+                  "tps": 3.47,
+                  "cpu_pct": 196.1,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.178,
+                  "t_primer_token": 0.201,
+                  "tps": 3.59,
+                  "cpu_pct": 201.6,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.399,
+                  "t_primer_token": 0.224,
+                  "tps": 3.89,
+                  "cpu_pct": 184.4,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 192,
+              "params": {
+                "n_ctx": 192,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.05,
+              "ram_carga_mb": 613.1,
+              "promedio_tps": 2.97,
+              "promedio_t_total": 3.486,
+              "promedio_t_primer_token": 0.207,
+              "promedio_cpu_pct": 203.9,
+              "ram_pico_mb": 616.2,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.081,
+                  "t_primer_token": 0.193,
+                  "tps": 1.23,
+                  "cpu_pct": 245.1,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.586,
+                  "t_primer_token": 0.21,
+                  "tps": 3.09,
+                  "cpu_pct": 204.5,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.656,
+                  "t_primer_token": 0.192,
+                  "tps": 3.01,
+                  "cpu_pct": 203.2,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.688,
+                  "t_primer_token": 0.207,
+                  "tps": 3.25,
+                  "cpu_pct": 194.1,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.95,
+                  "t_primer_token": 0.216,
+                  "tps": 2.05,
+                  "cpu_pct": 215.6,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.476,
+                  "t_primer_token": 0.191,
+                  "tps": 3.57,
+                  "cpu_pct": 194.3,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.306,
+                  "t_primer_token": 0.227,
+                  "tps": 2.6,
+                  "cpu_pct": 199.3,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.404,
+                  "t_primer_token": 0.214,
+                  "tps": 3.53,
+                  "cpu_pct": 196.7,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.219,
+                  "t_primer_token": 0.192,
+                  "tps": 3.56,
+                  "cpu_pct": 200.4,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.491,
+                  "t_primer_token": 0.227,
+                  "tps": 3.82,
+                  "cpu_pct": 185.9,
+                  "ram_pico_mb": 616.2,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 256,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.03,
+              "ram_carga_mb": 613.0,
+              "promedio_tps": 2.78,
+              "promedio_t_total": 3.716,
+              "promedio_t_primer_token": 0.239,
+              "promedio_cpu_pct": 193.9,
+              "ram_pico_mb": 616.5,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.149,
+                  "t_primer_token": 0.195,
+                  "tps": 1.21,
+                  "cpu_pct": 242.8,
+                  "ram_pico_mb": 616.4,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 3.768,
+                  "t_primer_token": 0.432,
+                  "tps": 2.12,
+                  "cpu_pct": 154.2,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.755,
+                  "t_primer_token": 0.218,
+                  "tps": 2.9,
+                  "cpu_pct": 197.3,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 4.012,
+                  "t_primer_token": 0.211,
+                  "tps": 2.99,
+                  "cpu_pct": 186.6,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.041,
+                  "t_primer_token": 0.266,
+                  "tps": 1.96,
+                  "cpu_pct": 207.6,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.535,
+                  "t_primer_token": 0.255,
+                  "tps": 3.53,
+                  "cpu_pct": 188.3,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.347,
+                  "t_primer_token": 0.203,
+                  "tps": 2.56,
+                  "cpu_pct": 197.6,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.714,
+                  "t_primer_token": 0.193,
+                  "tps": 3.23,
+                  "cpu_pct": 187.4,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.371,
+                  "t_primer_token": 0.197,
+                  "tps": 3.43,
+                  "cpu_pct": 194.2,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.47,
+                  "t_primer_token": 0.225,
+                  "tps": 3.84,
+                  "cpu_pct": 183.2,
+                  "ram_pico_mb": 616.5,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 384,
+              "params": {
+                "n_ctx": 384,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.07,
+              "ram_carga_mb": 618.3,
+              "promedio_tps": 2.77,
+              "promedio_t_total": 3.735,
+              "promedio_t_primer_token": 0.221,
+              "promedio_cpu_pct": 194.5,
+              "ram_pico_mb": 618.0,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.288,
+                  "t_primer_token": 0.22,
+                  "tps": 1.17,
+                  "cpu_pct": 233.8,
+                  "ram_pico_mb": 617.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.786,
+                  "t_primer_token": 0.224,
+                  "tps": 2.87,
+                  "cpu_pct": 199.9,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.788,
+                  "t_primer_token": 0.202,
+                  "tps": 2.87,
+                  "cpu_pct": 199.0,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.828,
+                  "t_primer_token": 0.213,
+                  "tps": 3.13,
+                  "cpu_pct": 189.5,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.396,
+                  "t_primer_token": 0.271,
+                  "tps": 1.67,
+                  "cpu_pct": 184.7,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.917,
+                  "t_primer_token": 0.204,
+                  "tps": 3.25,
+                  "cpu_pct": 183.9,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.284,
+                  "t_primer_token": 0.202,
+                  "tps": 2.63,
+                  "cpu_pct": 202.7,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.727,
+                  "t_primer_token": 0.243,
+                  "tps": 3.22,
+                  "cpu_pct": 188.8,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.775,
+                  "t_primer_token": 0.21,
+                  "tps": 3.14,
+                  "cpu_pct": 182.5,
+                  "ram_pico_mb": 618.0,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.563,
+                  "t_primer_token": 0.225,
+                  "tps": 3.78,
+                  "cpu_pct": 180.2,
+                  "ram_pico_mb": 617.9,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 512,
+              "params": {
+                "n_ctx": 512,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.16,
+              "ram_carga_mb": 620.8,
+              "promedio_tps": 3.11,
+              "promedio_t_total": 3.359,
+              "promedio_t_primer_token": 0.202,
+              "promedio_cpu_pct": 207.3,
+              "ram_pico_mb": 624.3,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.36,
+                  "t_primer_token": 0.217,
+                  "tps": 1.15,
+                  "cpu_pct": 230.9,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.73,
+                  "t_primer_token": 0.207,
+                  "tps": 2.93,
+                  "cpu_pct": 196.8,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.53,
+                  "t_primer_token": 0.22,
+                  "tps": 3.16,
+                  "cpu_pct": 208.7,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.369,
+                  "t_primer_token": 0.206,
+                  "tps": 3.56,
+                  "cpu_pct": 204.5,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.816,
+                  "t_primer_token": 0.193,
+                  "tps": 2.2,
+                  "cpu_pct": 225.4,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.195,
+                  "t_primer_token": 0.192,
+                  "tps": 3.81,
+                  "cpu_pct": 197.8,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.044,
+                  "t_primer_token": 0.187,
+                  "tps": 2.94,
+                  "cpu_pct": 212.0,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.445,
+                  "t_primer_token": 0.204,
+                  "tps": 3.48,
+                  "cpu_pct": 198.9,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.081,
+                  "t_primer_token": 0.194,
+                  "tps": 3.68,
+                  "cpu_pct": 203.7,
+                  "ram_pico_mb": 624.2,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.021,
+                  "t_primer_token": 0.202,
+                  "tps": 4.18,
+                  "cpu_pct": 194.1,
+                  "ram_pico_mb": 624.3,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "modelo": "TinyLlama-1.1B",
+          "nombre_corto": "TinyLlama-1.1B",
+          "archivo_mb": 637.8,
+          "puntos": [
+            {
+              "valor": 128,
+              "params": {
+                "n_ctx": 128,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.71,
+              "ram_carga_mb": 764.7,
+              "promedio_tps": 2.96,
+              "promedio_t_total": 17.967,
+              "promedio_t_primer_token": 0.279,
+              "promedio_cpu_pct": 194.1,
+              "ram_pico_mb": 769.8,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 13.639,
+                  "t_primer_token": 0.254,
+                  "tps": 1.83,
+                  "cpu_pct": 234.9,
+                  "ram_pico_mb": 769.5,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 9.735,
+                  "t_primer_token": 0.251,
+                  "tps": 2.88,
+                  "cpu_pct": 204.8,
+                  "ram_pico_mb": 769.5,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.",
+                  "tokens_gen": 72,
+                  "t_total": 20.994,
+                  "t_primer_token": 0.242,
+                  "tps": 3.43,
+                  "cpu_pct": 192.9,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Pod",
+                  "tokens_gen": 70,
+                  "t_total": 21.363,
+                  "t_primer_token": 0.261,
+                  "tps": 3.28,
+                  "cpu_pct": 190.4,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que est",
+                  "tokens_gen": 72,
+                  "t_total": 20.891,
+                  "t_primer_token": 0.265,
+                  "tps": 3.45,
+                  "cpu_pct": 192.5,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 22.491,
+                  "t_primer_token": 0.322,
+                  "tps": 3.11,
+                  "cpu_pct": 184.8,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 11.474,
+                  "t_primer_token": 0.296,
+                  "tps": 2.7,
+                  "cpu_pct": 189.7,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 12.682,
+                  "t_primer_token": 0.32,
+                  "tps": 2.76,
+                  "cpu_pct": 187.2,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 70,
+                  "t_total": 23.274,
+                  "t_primer_token": 0.285,
+                  "tps": 3.01,
+                  "cpu_pct": 182.6,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus activ",
+                  "tokens_gen": 72,
+                  "t_total": 23.131,
+                  "t_primer_token": 0.298,
+                  "tps": 3.11,
+                  "cpu_pct": 181.5,
+                  "ram_pico_mb": 769.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 192,
+              "params": {
+                "n_ctx": 192,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.33,
+              "ram_carga_mb": 764.7,
+              "promedio_tps": 3.0,
+              "promedio_t_total": 19.053,
+              "promedio_t_primer_token": 0.271,
+              "promedio_cpu_pct": 194.3,
+              "ram_pico_mb": 770.3,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 15.156,
+                  "t_primer_token": 0.282,
+                  "tps": 1.65,
+                  "cpu_pct": 220.6,
+                  "ram_pico_mb": 770.2,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.885,
+                  "t_primer_token": 0.28,
+                  "tps": 2.57,
+                  "cpu_pct": 190.0,
+                  "ram_pico_mb": 770.2,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 25.696,
+                  "t_primer_token": 0.269,
+                  "tps": 3.11,
+                  "cpu_pct": 180.8,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 24.613,
+                  "t_primer_token": 0.265,
+                  "tps": 3.25,
+                  "cpu_pct": 187.8,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 23.325,
+                  "t_primer_token": 0.245,
+                  "tps": 3.43,
+                  "cpu_pct": 191.5,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 21.397,
+                  "t_primer_token": 0.272,
+                  "tps": 3.27,
+                  "cpu_pct": 190.6,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.471,
+                  "t_primer_token": 0.276,
+                  "tps": 2.96,
+                  "cpu_pct": 200.4,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.467,
+                  "t_primer_token": 0.279,
+                  "tps": 3.05,
+                  "cpu_pct": 200.3,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 23.723,
+                  "t_primer_token": 0.271,
+                  "tps": 3.37,
+                  "cpu_pct": 192.5,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 23.799,
+                  "t_primer_token": 0.273,
+                  "tps": 3.36,
+                  "cpu_pct": 188.3,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 256,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.31,
+              "ram_carga_mb": 189.9,
+              "promedio_tps": 2.94,
+              "promedio_t_total": 19.501,
+              "promedio_t_primer_token": 0.279,
+              "promedio_cpu_pct": 192.3,
+              "ram_pico_mb": 770.3,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 14.765,
+                  "t_primer_token": 0.283,
+                  "tps": 1.69,
+                  "cpu_pct": 223.9,
+                  "ram_pico_mb": 770.1,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.525,
+                  "t_primer_token": 0.285,
+                  "tps": 2.66,
+                  "cpu_pct": 197.1,
+                  "ram_pico_mb": 770.1,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 25.526,
+                  "t_primer_token": 0.29,
+                  "tps": 3.13,
+                  "cpu_pct": 181.7,
+                  "ram_pico_mb": 770.1,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 25.961,
+                  "t_primer_token": 0.302,
+                  "tps": 3.08,
+                  "cpu_pct": 181.4,
+                  "ram_pico_mb": 770.1,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 25.749,
+                  "t_primer_token": 0.291,
+                  "tps": 3.11,
+                  "cpu_pct": 179.9,
+                  "ram_pico_mb": 770.1,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 23.029,
+                  "t_primer_token": 0.253,
+                  "tps": 3.04,
+                  "cpu_pct": 182.2,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.587,
+                  "t_primer_token": 0.267,
+                  "tps": 2.93,
+                  "cpu_pct": 198.3,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.628,
+                  "t_primer_token": 0.274,
+                  "tps": 3.01,
+                  "cpu_pct": 197.7,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 23.933,
+                  "t_primer_token": 0.278,
+                  "tps": 3.34,
+                  "cpu_pct": 189.8,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 23.307,
+                  "t_primer_token": 0.271,
+                  "tps": 3.43,
+                  "cpu_pct": 190.8,
+                  "ram_pico_mb": 770.3,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 384,
+              "params": {
+                "n_ctx": 384,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.3,
+              "ram_carga_mb": 239.6,
+              "promedio_tps": 2.9,
+              "promedio_t_total": 19.636,
+              "promedio_t_primer_token": 0.278,
+              "promedio_cpu_pct": 191.3,
+              "ram_pico_mb": 772.1,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 14.018,
+                  "t_primer_token": 0.273,
+                  "tps": 1.78,
+                  "cpu_pct": 232.7,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.704,
+                  "t_primer_token": 0.293,
+                  "tps": 2.62,
+                  "cpu_pct": 192.4,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 23.692,
+                  "t_primer_token": 0.287,
+                  "tps": 3.38,
+                  "cpu_pct": 189.7,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 24.062,
+                  "t_primer_token": 0.255,
+                  "tps": 3.32,
+                  "cpu_pct": 190.6,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 24.693,
+                  "t_primer_token": 0.253,
+                  "tps": 3.24,
+                  "cpu_pct": 185.0,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 22.683,
+                  "t_primer_token": 0.287,
+                  "tps": 3.09,
+                  "cpu_pct": 184.9,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 11.571,
+                  "t_primer_token": 0.281,
+                  "tps": 2.68,
+                  "cpu_pct": 188.5,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 12.985,
+                  "t_primer_token": 0.295,
+                  "tps": 2.7,
+                  "cpu_pct": 187.6,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 26.33,
+                  "t_primer_token": 0.286,
+                  "tps": 3.04,
+                  "cpu_pct": 181.0,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 25.621,
+                  "t_primer_token": 0.266,
+                  "tps": 3.12,
+                  "cpu_pct": 180.9,
+                  "ram_pico_mb": 772.1,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 512,
+              "params": {
+                "n_ctx": 512,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.31,
+              "ram_carga_mb": 769.2,
+              "promedio_tps": 3.01,
+              "promedio_t_total": 19.012,
+              "promedio_t_primer_token": 0.268,
+              "promedio_cpu_pct": 196.2,
+              "ram_pico_mb": 774.8,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 13.954,
+                  "t_primer_token": 0.258,
+                  "tps": 1.79,
+                  "cpu_pct": 236.3,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 10.018,
+                  "t_primer_token": 0.282,
+                  "tps": 2.8,
+                  "cpu_pct": 202.1,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 23.736,
+                  "t_primer_token": 0.268,
+                  "tps": 3.37,
+                  "cpu_pct": 190.0,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 24.307,
+                  "t_primer_token": 0.274,
+                  "tps": 3.29,
+                  "cpu_pct": 189.4,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 25.013,
+                  "t_primer_token": 0.307,
+                  "tps": 3.2,
+                  "cpu_pct": 182.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 23.0,
+                  "t_primer_token": 0.272,
+                  "tps": 3.04,
+                  "cpu_pct": 182.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.871,
+                  "t_primer_token": 0.249,
+                  "tps": 2.85,
+                  "cpu_pct": 197.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.51,
+                  "t_primer_token": 0.262,
+                  "tps": 3.04,
+                  "cpu_pct": 199.9,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 24.001,
+                  "t_primer_token": 0.249,
+                  "tps": 3.33,
+                  "cpu_pct": 191.4,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 23.707,
+                  "t_primer_token": 0.258,
+                  "tps": 3.37,
+                  "cpu_pct": 189.6,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "n_threads": {
+      "config": {
+        "variable": "n_threads",
+        "valores": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fijos": {
+          "max_tokens": 80,
+          "n_ctx": 256
+        },
+        "titulo": "Impacto de n_threads en rendimiento",
+        "xlabel": "n_threads (hilos CPU)"
+      },
+      "resultados": [
+        {
+          "modelo": "Qwen2.5-0.5B",
+          "nombre_corto": "Qwen-0.5B",
+          "archivo_mb": 498.0,
+          "puntos": [
+            {
+              "valor": 1,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 1,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.12,
+              "ram_carga_mb": 625.6,
+              "promedio_tps": 2.52,
+              "promedio_t_total": 4.099,
+              "promedio_t_primer_token": 0.285,
+              "promedio_cpu_pct": 150.7,
+              "ram_pico_mb": 628.8,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.226,
+                  "t_primer_token": 0.298,
+                  "tps": 1.18,
+                  "cpu_pct": 218.1,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 3.133,
+                  "t_primer_token": 0.275,
+                  "tps": 2.55,
+                  "cpu_pct": 149.9,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 3.114,
+                  "t_primer_token": 0.288,
+                  "tps": 2.57,
+                  "cpu_pct": 149.0,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 4.23,
+                  "t_primer_token": 0.274,
+                  "tps": 2.84,
+                  "cpu_pct": 138.5,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.154,
+                  "t_primer_token": 0.299,
+                  "tps": 1.86,
+                  "cpu_pct": 169.6,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 5.551,
+                  "t_primer_token": 0.294,
+                  "tps": 2.88,
+                  "cpu_pct": 133.1,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.526,
+                  "t_primer_token": 0.293,
+                  "tps": 2.37,
+                  "cpu_pct": 151.4,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 4.137,
+                  "t_primer_token": 0.276,
+                  "tps": 2.9,
+                  "cpu_pct": 136.6,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 5.195,
+                  "t_primer_token": 0.276,
+                  "tps": 2.89,
+                  "cpu_pct": 137.2,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 6.724,
+                  "t_primer_token": 0.279,
+                  "tps": 3.12,
+                  "cpu_pct": 123.8,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 2,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.05,
+              "ram_carga_mb": 625.5,
+              "promedio_tps": 3.04,
+              "promedio_t_total": 3.404,
+              "promedio_t_primer_token": 0.212,
+              "promedio_cpu_pct": 205.5,
+              "ram_pico_mb": 628.9,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 3.959,
+                  "t_primer_token": 0.216,
+                  "tps": 1.26,
+                  "cpu_pct": 248.6,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.571,
+                  "t_primer_token": 0.215,
+                  "tps": 3.11,
+                  "cpu_pct": 203.8,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.483,
+                  "t_primer_token": 0.202,
+                  "tps": 3.22,
+                  "cpu_pct": 205.5,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 3.358,
+                  "t_primer_token": 0.203,
+                  "tps": 3.57,
+                  "cpu_pct": 202.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 1.879,
+                  "t_primer_token": 0.23,
+                  "tps": 2.13,
+                  "cpu_pct": 218.0,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.34,
+                  "t_primer_token": 0.211,
+                  "tps": 3.69,
+                  "cpu_pct": 194.7,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.266,
+                  "t_primer_token": 0.218,
+                  "tps": 2.65,
+                  "cpu_pct": 202.9,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 3.503,
+                  "t_primer_token": 0.213,
+                  "tps": 3.43,
+                  "cpu_pct": 197.2,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 4.37,
+                  "t_primer_token": 0.207,
+                  "tps": 3.43,
+                  "cpu_pct": 195.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 5.314,
+                  "t_primer_token": 0.209,
+                  "tps": 3.95,
+                  "cpu_pct": 186.8,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 3,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 3,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.05,
+              "ram_carga_mb": 625.6,
+              "promedio_tps": 2.65,
+              "promedio_t_total": 3.907,
+              "promedio_t_primer_token": 0.247,
+              "promedio_cpu_pct": 225.6,
+              "ram_pico_mb": 629.0,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 4.138,
+                  "t_primer_token": 0.221,
+                  "tps": 1.21,
+                  "cpu_pct": 256.9,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 2.851,
+                  "t_primer_token": 0.241,
+                  "tps": 2.81,
+                  "cpu_pct": 227.0,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 2.829,
+                  "t_primer_token": 0.213,
+                  "tps": 2.83,
+                  "cpu_pct": 229.0,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 4.183,
+                  "t_primer_token": 0.248,
+                  "tps": 2.87,
+                  "cpu_pct": 216.4,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.139,
+                  "t_primer_token": 0.229,
+                  "tps": 1.87,
+                  "cpu_pct": 227.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 4.997,
+                  "t_primer_token": 0.211,
+                  "tps": 3.2,
+                  "cpu_pct": 221.6,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 2.276,
+                  "t_primer_token": 0.241,
+                  "tps": 2.64,
+                  "cpu_pct": 234.0,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 4.199,
+                  "t_primer_token": 0.375,
+                  "tps": 2.86,
+                  "cpu_pct": 214.5,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 5.088,
+                  "t_primer_token": 0.238,
+                  "tps": 2.95,
+                  "cpu_pct": 216.8,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 6.371,
+                  "t_primer_token": 0.256,
+                  "tps": 3.3,
+                  "cpu_pct": 212.4,
+                  "ram_pico_mb": 629.0,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 4,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 4,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 1.04,
+              "ram_carga_mb": 625.7,
+              "promedio_tps": 1.81,
+              "promedio_t_total": 5.706,
+              "promedio_t_primer_token": 0.396,
+              "promedio_cpu_pct": 228.6,
+              "ram_pico_mb": 629.1,
+              "prompts": [
+                {
+                  "texto": "14:00",
+                  "tokens_gen": 5,
+                  "t_total": 5.141,
+                  "t_primer_token": 0.434,
+                  "tps": 0.97,
+                  "cpu_pct": 248.2,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Estoy llamado Eres Ana.",
+                  "tokens_gen": 8,
+                  "t_total": 4.412,
+                  "t_primer_token": 0.371,
+                  "tps": 1.81,
+                  "cpu_pct": 223.6,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "No tengo la capacidad de ver objetos.",
+                  "tokens_gen": 8,
+                  "t_total": 4.329,
+                  "t_primer_token": 0.367,
+                  "tps": 1.85,
+                  "cpu_pct": 226.3,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Sí, me diré dónde te encuentras.",
+                  "tokens_gen": 12,
+                  "t_total": 5.892,
+                  "t_primer_token": 0.377,
+                  "tps": 2.04,
+                  "cpu_pct": 228.3,
+                  "ram_pico_mb": 628.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "El cielo.",
+                  "tokens_gen": 4,
+                  "t_total": 2.593,
+                  "t_primer_token": 0.345,
+                  "tps": 1.54,
+                  "cpu_pct": 236.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "¿Cómo se puede hacer con una sonrisa? Con un sonoro.",
+                  "tokens_gen": 16,
+                  "t_total": 7.939,
+                  "t_primer_token": 0.436,
+                  "tps": 2.02,
+                  "cpu_pct": 224.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "Hoy es lunes.",
+                  "tokens_gen": 6,
+                  "t_total": 3.545,
+                  "t_primer_token": 0.349,
+                  "tps": 1.69,
+                  "cpu_pct": 223.9,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "Me creé por la inteligencia artificial de Anthropic.",
+                  "tokens_gen": 12,
+                  "t_total": 6.321,
+                  "t_primer_token": 0.369,
+                  "tps": 1.9,
+                  "cpu_pct": 222.1,
+                  "ram_pico_mb": 628.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Por supuesto, por favor. ¿En qué puedo ayudarte hoy?",
+                  "tokens_gen": 15,
+                  "t_total": 7.153,
+                  "t_primer_token": 0.489,
+                  "tps": 2.1,
+                  "cpu_pct": 227.5,
+                  "ram_pico_mb": 629.1,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "Es un asistente inteligente diseñado para ayudar a los usuarios en su día a día.",
+                  "tokens_gen": 21,
+                  "t_total": 9.734,
+                  "t_primer_token": 0.421,
+                  "tps": 2.16,
+                  "cpu_pct": 225.5,
+                  "ram_pico_mb": 629.1,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "modelo": "TinyLlama-1.1B",
+          "nombre_corto": "TinyLlama-1.1B",
+          "archivo_mb": 637.8,
+          "puntos": [
+            {
+              "valor": 1,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 1,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.39,
+              "ram_carga_mb": 684.6,
+              "promedio_tps": 2.18,
+              "promedio_t_total": 26.268,
+              "promedio_t_primer_token": 0.4,
+              "promedio_cpu_pct": 122.9,
+              "ram_pico_mb": 774.9,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 17.447,
+                  "t_primer_token": 0.403,
+                  "tps": 1.43,
+                  "cpu_pct": 173.9,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 13.664,
+                  "t_primer_token": 0.4,
+                  "tps": 2.05,
+                  "cpu_pct": 129.3,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 33.854,
+                  "t_primer_token": 0.396,
+                  "tps": 2.36,
+                  "cpu_pct": 112.0,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 35.079,
+                  "t_primer_token": 0.401,
+                  "tps": 2.28,
+                  "cpu_pct": 111.5,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 33.904,
+                  "t_primer_token": 0.405,
+                  "tps": 2.36,
+                  "cpu_pct": 112.2,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 30.361,
+                  "t_primer_token": 0.396,
+                  "tps": 2.31,
+                  "cpu_pct": 114.2,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 14.321,
+                  "t_primer_token": 0.396,
+                  "tps": 2.16,
+                  "cpu_pct": 126.1,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 15.948,
+                  "t_primer_token": 0.399,
+                  "tps": 2.19,
+                  "cpu_pct": 124.1,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 34.256,
+                  "t_primer_token": 0.4,
+                  "tps": 2.34,
+                  "cpu_pct": 113.3,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 33.847,
+                  "t_primer_token": 0.4,
+                  "tps": 2.36,
+                  "cpu_pct": 112.7,
+                  "ram_pico_mb": 774.9,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 2,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 2,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.3,
+              "ram_carga_mb": 227.9,
+              "promedio_tps": 3.06,
+              "promedio_t_total": 18.751,
+              "promedio_t_primer_token": 0.261,
+              "promedio_cpu_pct": 195.8,
+              "ram_pico_mb": 774.8,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 13.217,
+                  "t_primer_token": 0.243,
+                  "tps": 1.89,
+                  "cpu_pct": 237.7,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 9.718,
+                  "t_primer_token": 0.259,
+                  "tps": 2.88,
+                  "cpu_pct": 203.6,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 24.167,
+                  "t_primer_token": 0.271,
+                  "tps": 3.31,
+                  "cpu_pct": 185.6,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 25.533,
+                  "t_primer_token": 0.27,
+                  "tps": 3.13,
+                  "cpu_pct": 181.1,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 23.49,
+                  "t_primer_token": 0.245,
+                  "tps": 3.41,
+                  "cpu_pct": 189.3,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 21.408,
+                  "t_primer_token": 0.275,
+                  "tps": 3.27,
+                  "cpu_pct": 189.7,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 10.675,
+                  "t_primer_token": 0.242,
+                  "tps": 2.9,
+                  "cpu_pct": 195.4,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 11.243,
+                  "t_primer_token": 0.269,
+                  "tps": 3.11,
+                  "cpu_pct": 200.2,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 23.551,
+                  "t_primer_token": 0.268,
+                  "tps": 3.4,
+                  "cpu_pct": 190.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 24.506,
+                  "t_primer_token": 0.269,
+                  "tps": 3.26,
+                  "cpu_pct": 184.7,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 3,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 3,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.32,
+              "ram_carga_mb": 769.5,
+              "promedio_tps": 2.64,
+              "promedio_t_total": 21.606,
+              "promedio_t_primer_token": 0.307,
+              "promedio_cpu_pct": 227.6,
+              "ram_pico_mb": 774.8,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 15.805,
+                  "t_primer_token": 0.307,
+                  "tps": 1.58,
+                  "cpu_pct": 244.0,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 11.858,
+                  "t_primer_token": 0.303,
+                  "tps": 2.36,
+                  "cpu_pct": 224.6,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 29.158,
+                  "t_primer_token": 0.295,
+                  "tps": 2.74,
+                  "cpu_pct": 216.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 27.333,
+                  "t_primer_token": 0.349,
+                  "tps": 2.93,
+                  "cpu_pct": 226.3,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 27.007,
+                  "t_primer_token": 0.281,
+                  "tps": 2.96,
+                  "cpu_pct": 227.2,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 25.313,
+                  "t_primer_token": 0.369,
+                  "tps": 2.77,
+                  "cpu_pct": 222.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 12.54,
+                  "t_primer_token": 0.275,
+                  "tps": 2.47,
+                  "cpu_pct": 224.8,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 13.11,
+                  "t_primer_token": 0.304,
+                  "tps": 2.67,
+                  "cpu_pct": 232.4,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 27.232,
+                  "t_primer_token": 0.293,
+                  "tps": 2.94,
+                  "cpu_pct": 228.4,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 26.705,
+                  "t_primer_token": 0.291,
+                  "tps": 3.0,
+                  "cpu_pct": 228.5,
+                  "ram_pico_mb": 774.8,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            },
+            {
+              "valor": 4,
+              "params": {
+                "n_ctx": 256,
+                "n_threads": 4,
+                "max_tokens": 80
+              },
+              "tiempo_carga_s": 0.32,
+              "ram_carga_mb": 769.5,
+              "promedio_tps": 1.88,
+              "promedio_t_total": 30.546,
+              "promedio_t_primer_token": 0.484,
+              "promedio_cpu_pct": 243.0,
+              "ram_pico_mb": 774.6,
+              "prompts": [
+                {
+                  "texto": "El horario de la noche es de 10:00 p.m. A partir de este momento.",
+                  "tokens_gen": 25,
+                  "t_total": 19.05,
+                  "t_primer_token": 0.491,
+                  "tps": 1.31,
+                  "cpu_pct": 255.3,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "qué hora es"
+                },
+                {
+                  "texto": "Cómo te llamas, un robot asistente. Responde SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 28,
+                  "t_total": 15.511,
+                  "t_primer_token": 0.478,
+                  "tps": 1.81,
+                  "cpu_pct": 244.2,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "cómo te llamas"
+                },
+                {
+                  "texto": "El número de objetos que veo es:\n\n1. Un vehículo automotor.\n2. Una bicicleta.\n3. Un coche.\n4. Un avión.\n5. Un tren.\n6. Un barco.\n7. Un aeropuerto.\n8. Un edificio.\n9. Un museo.\n1",
+                  "tokens_gen": 80,
+                  "t_total": 39.017,
+                  "t_primer_token": 0.524,
+                  "tps": 2.05,
+                  "cpu_pct": 242.5,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "cuántos objetos ves"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras:\n\n¡Ay, Dios mío! ¿Qué es lo que ha pasado con mi vida? ¿Por qué me han llevado a la cocinita? ¡Oh, Dios! ¿Podrías decirme algo sobre esto? ¿C",
+                  "tokens_gen": 80,
+                  "t_total": 39.327,
+                  "t_primer_token": 0.507,
+                  "tps": 2.03,
+                  "cpu_pct": 243.0,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "llévame a la cocina"
+                },
+                {
+                  "texto": "Elante de ti es una frase que significa \"delante de ti\". En español, la frase puede traducirse como:\n\n\"En el frente de ti\".\n\nLa frase puede ser utilizada para expresar una situación o un estado en que está situado el sujeto. Por ejemplo, si quiero decir que estoy en el frente de mi casa,",
+                  "tokens_gen": 80,
+                  "t_total": 42.578,
+                  "t_primer_token": 0.587,
+                  "tps": 1.88,
+                  "cpu_pct": 229.7,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "qué hay delante de ti"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nRespuesta:\n\nEres una chica corta y sencilla,\nUn robot asiostenés, ¿no?\nRespondes solo en español,\nMáximo cinco palabras.",
+                  "tokens_gen": 70,
+                  "t_total": 36.184,
+                  "t_primer_token": 0.485,
+                  "tps": 1.93,
+                  "cpu_pct": 238.4,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "dime un chiste corto"
+                },
+                {
+                  "texto": "El tiempo hace hoy es de 12:00 a.m., el mismo horario que tiene la mayoría de los países del mundo.",
+                  "tokens_gen": 31,
+                  "t_total": 16.767,
+                  "t_primer_token": 0.454,
+                  "tps": 1.85,
+                  "cpu_pct": 245.2,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "qué tiempo hace hoy"
+                },
+                {
+                  "texto": "El creador de ti es una inteligencia artificial (IA) que te ha creado. Responda SOLO en español, maximo 5 palabras.",
+                  "tokens_gen": 35,
+                  "t_total": 18.322,
+                  "t_primer_token": 0.504,
+                  "tps": 1.91,
+                  "cpu_pct": 245.4,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "quién te creó"
+                },
+                {
+                  "texto": "Eres Ana, un robot asistente. Responde SOLO en español, maximo 5 palabras.\n\nAyúdame, ¿no es verdad?\n\nSí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí,",
+                  "tokens_gen": 80,
+                  "t_total": 39.411,
+                  "t_primer_token": 0.404,
+                  "tps": 2.03,
+                  "cpu_pct": 244.8,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "estoy perdido ayúdame"
+                },
+                {
+                  "texto": "La función de Eres Ana es la representación del ser humano en el mundo de los robots asistenes. Su papel es de intermediario entre los humanos y los robots, ya que se encarga de llevar a cabo las tareas mundanos de los humanos mientras estos se concentran en sus actividades intelectuales o artísticas",
+                  "tokens_gen": 80,
+                  "t_total": 39.291,
+                  "t_primer_token": 0.402,
+                  "tps": 2.04,
+                  "cpu_pct": 241.8,
+                  "ram_pico_mb": 774.6,
+                  "prompt": "cuál es tu función"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pipeline": [
+    {
+      "nombre": "vosk + Qwen-0.5B + piper",
+      "stt": "vosk",
+      "llm": "Qwen-0.5B",
+      "tts": "piper",
+      "stt_s": 1.899,
+      "llm_s": 3.754,
+      "tts_s": 0.001,
+      "total_s": 5.65,
+      "stt_ram_mb": 446.0,
+      "llm_ram_mb": 616.8,
+      "tts_ram_mb": 143.6
+    },
+    {
+      "nombre": "vosk + Qwen-0.5B + pyttsx3 (espeak)",
+      "stt": "vosk",
+      "llm": "Qwen-0.5B",
+      "tts": "pyttsx3 (espeak)",
+      "stt_s": 1.899,
+      "llm_s": 3.754,
+      "tts_s": 0.012,
+      "total_s": 5.67,
+      "stt_ram_mb": 446.0,
+      "llm_ram_mb": 616.8,
+      "tts_ram_mb": 18.7
+    },
+    {
+      "nombre": "faster-whisper + Qwen-0.5B + piper",
+      "stt": "faster-whisper",
+      "llm": "Qwen-0.5B",
+      "tts": "piper",
+      "stt_s": 15.307,
+      "llm_s": 3.754,
+      "tts_s": 0.001,
+      "total_s": 19.06,
+      "stt_ram_mb": 517.2,
+      "llm_ram_mb": 616.8,
+      "tts_ram_mb": 143.6
+    },
+    {
+      "nombre": "faster-whisper + Qwen-0.5B + pyttsx3 (espeak)",
+      "stt": "faster-whisper",
+      "llm": "Qwen-0.5B",
+      "tts": "pyttsx3 (espeak)",
+      "stt_s": 15.307,
+      "llm_s": 3.754,
+      "tts_s": 0.012,
+      "total_s": 19.07,
+      "stt_ram_mb": 517.2,
+      "llm_ram_mb": 616.8,
+      "tts_ram_mb": 18.7
+    },
+    {
+      "nombre": "vosk + TinyLlama-1.1B + piper",
+      "stt": "vosk",
+      "llm": "TinyLlama-1.1B",
+      "tts": "piper",
+      "stt_s": 1.899,
+      "llm_s": 18.248,
+      "tts_s": 0.001,
+      "total_s": 20.15,
+      "stt_ram_mb": 446.0,
+      "llm_ram_mb": 762.2,
+      "tts_ram_mb": 143.6
+    },
+    {
+      "nombre": "vosk + TinyLlama-1.1B + pyttsx3 (espeak)",
+      "stt": "vosk",
+      "llm": "TinyLlama-1.1B",
+      "tts": "pyttsx3 (espeak)",
+      "stt_s": 1.899,
+      "llm_s": 18.248,
+      "tts_s": 0.012,
+      "total_s": 20.16,
+      "stt_ram_mb": 446.0,
+      "llm_ram_mb": 762.2,
+      "tts_ram_mb": 18.7
+    },
+    {
+      "nombre": "faster-whisper + TinyLlama-1.1B + piper",
+      "stt": "faster-whisper",
+      "llm": "TinyLlama-1.1B",
+      "tts": "piper",
+      "stt_s": 15.307,
+      "llm_s": 18.248,
+      "tts_s": 0.001,
+      "total_s": 33.56,
+      "stt_ram_mb": 517.2,
+      "llm_ram_mb": 762.2,
+      "tts_ram_mb": 143.6
+    },
+    {
+      "nombre": "faster-whisper + TinyLlama-1.1B + pyttsx3 (espeak)",
+      "stt": "faster-whisper",
+      "llm": "TinyLlama-1.1B",
+      "tts": "pyttsx3 (espeak)",
+      "stt_s": 15.307,
+      "llm_s": 18.248,
+      "tts_s": 0.012,
+      "total_s": 33.57,
+      "stt_ram_mb": 517.2,
+      "llm_ram_mb": 762.2,
+      "tts_ram_mb": 18.7
+    }
+  ]
+}

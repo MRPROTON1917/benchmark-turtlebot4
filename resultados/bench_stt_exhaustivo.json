@@ -1,0 +1,1645 @@
+{
+  "timestamp": "2026-03-24T21:37:28.313079",
+  "hardware": {
+    "plataforma": "aarch64",
+    "cpu_cores": 4,
+    "ram_total_mb": 3789.8,
+    "ram_disponible_mb": 2046.3
+  },
+  "num_clips": 10,
+  "resultados": [
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-tiny_int8_beam1_best1",
+      "config": {
+        "modelo": "tiny",
+        "compute_type": "int8",
+        "beam_size": 1,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 1.14,
+      "ram_carga_mb": 430.0,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "y a la ransa, y a la adelante.",
+          "wer": 1.75,
+          "tiempo_s": 76.909,
+          "rtf": 41.823,
+          "ram_pico_mb": 475.0,
+          "cpu_pct": 219.1
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 7.05,
+          "rtf": 4.58,
+          "ram_pico_mb": 501.5,
+          "cpu_pct": 256.4
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que reste la unpe de ti.",
+          "wer": 0.6,
+          "tiempo_s": 7.405,
+          "rtf": 4.429,
+          "ram_pico_mb": 501.4,
+          "cpu_pct": 263.5
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_s": 17.036,
+          "rtf": 11.806,
+          "ram_pico_mb": 504.3,
+          "cpu_pct": 268.4
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "¡Anaudomo!",
+          "wer": 1.0,
+          "tiempo_s": 6.181,
+          "rtf": 5.156,
+          "ram_pico_mb": 504.6,
+          "cpu_pct": 261.7
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "a como el ramos.",
+          "wer": 0.75,
+          "tiempo_s": 6.391,
+          "rtf": 4.202,
+          "ram_pico_mb": 504.3,
+          "cpu_pct": 262.2
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Visas a comprar la vía!",
+          "wer": 1.667,
+          "tiempo_s": 14.283,
+          "rtf": 7.849,
+          "ram_pico_mb": 504.3,
+          "cpu_pct": 266.5
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Piscar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 6.94,
+          "rtf": 4.797,
+          "ram_pico_mb": 506.3,
+          "cpu_pct": 263.0
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "de marina.",
+          "wer": 1.0,
+          "tiempo_s": 6.854,
+          "rtf": 5.157,
+          "ram_pico_mb": 506.6,
+          "cpu_pct": 262.0
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "¡Onever a ver si!",
+          "wer": 0.75,
+          "tiempo_s": 7.018,
+          "rtf": 5.347,
+          "ram_pico_mb": 510.9,
+          "cpu_pct": 265.7
+        }
+      ],
+      "promedios": {
+        "wer": 1.052,
+        "tiempo_s": 15.607,
+        "rtf": 9.515,
+        "ram_pico_mb": 510.9,
+        "cpu_pct": 258.9
+      },
+      "clips_vad": [
+        {
+          "archivo": "frase_00.wav",
+          "transcripcion": "¡Para la ramsa, si lo amigrante!",
+          "wer": 1.5,
+          "tiempo_s": 47.708,
+          "rtf": 25.944
+        },
+        {
+          "archivo": "frase_01.wav",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 6.951,
+          "rtf": 4.515
+        },
+        {
+          "archivo": "frase_02.wav",
+          "transcripcion": "Que res de laante de ti.",
+          "wer": 0.6,
+          "tiempo_s": 7.517,
+          "rtf": 4.496
+        },
+        {
+          "archivo": "frase_03.wav",
+          "transcripcion": "¡No, no, no, no, no, no!",
+          "wer": 1.5,
+          "tiempo_s": 17.051,
+          "rtf": 11.817
+        },
+        {
+          "archivo": "frase_04.wav",
+          "transcripcion": "¡Anaudomo!",
+          "wer": 1.0,
+          "tiempo_s": 6.489,
+          "rtf": 5.413
+        },
+        {
+          "archivo": "frase_05.wav",
+          "transcripcion": "a como el ramos.",
+          "wer": 0.75,
+          "tiempo_s": 7.431,
+          "rtf": 4.885
+        },
+        {
+          "archivo": "frase_06.wav",
+          "transcripcion": "¡Ves la copila de hoy!",
+          "wer": 1.667,
+          "tiempo_s": 8.92,
+          "rtf": 4.902
+        },
+        {
+          "archivo": "frase_07.wav",
+          "transcripcion": "¡Piscar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 34.233,
+          "rtf": 23.665
+        },
+        {
+          "archivo": "frase_08.wav",
+          "transcripcion": "Puma mi amor",
+          "wer": 1.0,
+          "tiempo_s": 5.822,
+          "rtf": 4.38
+        },
+        {
+          "archivo": "frase_09.wav",
+          "transcripcion": "¡Onde va a ver!",
+          "wer": 1.0,
+          "tiempo_s": 7.354,
+          "rtf": 5.603
+        }
+      ],
+      "promedios_vad": {
+        "wer": 1.102,
+        "tiempo_s": 14.948,
+        "rtf": 9.562
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-tiny_int8_beam3_best1",
+      "config": {
+        "modelo": "tiny",
+        "compute_type": "int8",
+        "beam_size": 3,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 0.9,
+      "ram_carga_mb": 511.5,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "¡Ahora van, ¡as you're a villain!",
+          "wer": 1.5,
+          "tiempo_s": 30.709,
+          "rtf": 16.7,
+          "ram_pico_mb": 556.8,
+          "cpu_pct": 258.3
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 7.207,
+          "rtf": 4.681,
+          "ram_pico_mb": 567.8,
+          "cpu_pct": 257.9
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que vés de lámpe de ti.",
+          "wer": 0.4,
+          "tiempo_s": 3.62,
+          "rtf": 2.165,
+          "ram_pico_mb": 567.7,
+          "cpu_pct": 248.9
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "No, no, no, no, no, no, no, no.",
+          "wer": 2.0,
+          "tiempo_s": 24.801,
+          "rtf": 17.187,
+          "ram_pico_mb": 568.0,
+          "cpu_pct": 243.7
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un poco más.",
+          "wer": 1.0,
+          "tiempo_s": 7.048,
+          "rtf": 5.879,
+          "ram_pico_mb": 577.9,
+          "cpu_pct": 254.8
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "a como en la mas.",
+          "wer": 1.0,
+          "tiempo_s": 7.231,
+          "rtf": 4.754,
+          "ram_pico_mb": 577.5,
+          "cpu_pct": 253.3
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Ves a co-plag de hoy!",
+          "wer": 1.667,
+          "tiempo_s": 22.737,
+          "rtf": 12.495,
+          "ram_pico_mb": 577.5,
+          "cpu_pct": 258.2
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Pistar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 21.859,
+          "rtf": 15.111,
+          "ram_pico_mb": 577.8,
+          "cpu_pct": 258.9
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "Puma mi a fuego.",
+          "wer": 1.333,
+          "tiempo_s": 6.788,
+          "rtf": 5.107,
+          "ram_pico_mb": 577.8,
+          "cpu_pct": 254.3
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "¡Polver a ver si!",
+          "wer": 0.75,
+          "tiempo_s": 7.928,
+          "rtf": 6.04,
+          "ram_pico_mb": 577.7,
+          "cpu_pct": 256.3
+        }
+      ],
+      "promedios": {
+        "wer": 1.165,
+        "tiempo_s": 13.993,
+        "rtf": 9.012,
+        "ram_pico_mb": 577.9,
+        "cpu_pct": 254.5
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-tiny_int8_beam5_best3",
+      "config": {
+        "modelo": "tiny",
+        "compute_type": "int8",
+        "beam_size": 5,
+        "best_of": 3
+      },
+      "tiempo_carga_s": 0.91,
+      "ram_carga_mb": 543.6,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "¡Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah...",
+          "wer": 2.75,
+          "tiempo_s": 5.102,
+          "rtf": 2.775,
+          "ram_pico_mb": 592.0,
+          "cpu_pct": 244.9
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 10.15,
+          "rtf": 6.593,
+          "ram_pico_mb": 605.0,
+          "cpu_pct": 236.4
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que vés de lámpe de ti.",
+          "wer": 0.4,
+          "tiempo_s": 3.909,
+          "rtf": 2.338,
+          "ram_pico_mb": 613.7,
+          "cpu_pct": 245.3
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "¡No, no, no, no, no!",
+          "wer": 1.25,
+          "tiempo_s": 50.173,
+          "rtf": 34.77,
+          "ram_pico_mb": 613.5,
+          "cpu_pct": 237.7
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un poco más.",
+          "wer": 1.0,
+          "tiempo_s": 9.09,
+          "rtf": 7.582,
+          "ram_pico_mb": 646.7,
+          "cpu_pct": 238.2
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "¡Ah! ¿Cómo te llaman?",
+          "wer": 0.5,
+          "tiempo_s": 10.295,
+          "rtf": 6.769,
+          "ram_pico_mb": 646.7,
+          "cpu_pct": 237.9
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Besacal plag de huella!",
+          "wer": 1.333,
+          "tiempo_s": 11.907,
+          "rtf": 6.543,
+          "ram_pico_mb": 613.5,
+          "cpu_pct": 237.9
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Pistar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 47.632,
+          "rtf": 32.928,
+          "ram_pico_mb": 613.6,
+          "cpu_pct": 243.9
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "Puma mi a fuego.",
+          "wer": 1.333,
+          "tiempo_s": 9.984,
+          "rtf": 7.512,
+          "ram_pico_mb": 613.9,
+          "cpu_pct": 236.9
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "¡Polver a ver si!",
+          "wer": 0.75,
+          "tiempo_s": 10.939,
+          "rtf": 8.334,
+          "ram_pico_mb": 613.7,
+          "cpu_pct": 238.0
+        }
+      ],
+      "promedios": {
+        "wer": 1.132,
+        "tiempo_s": 16.918,
+        "rtf": 11.614,
+        "ram_pico_mb": 646.7,
+        "cpu_pct": 239.7
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-tiny_float32_beam1_best1",
+      "config": {
+        "modelo": "tiny",
+        "compute_type": "float32",
+        "beam_size": 1,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 0.77,
+      "ram_carga_mb": 619.6,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "que ya no hagan, que fue el que no hagan.",
+          "wer": 2.5,
+          "tiempo_s": 80.639,
+          "rtf": 43.852,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 247.6
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 11.032,
+          "rtf": 7.166,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 257.3
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que res de laante de ti.",
+          "wer": 0.6,
+          "tiempo_s": 12.114,
+          "rtf": 7.246,
+          "ram_pico_mb": 704.4,
+          "cpu_pct": 259.2
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "No, no, no, no, no.",
+          "wer": 1.25,
+          "tiempo_s": 54.808,
+          "rtf": 37.982,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 253.5
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "¡Anaudomo!",
+          "wer": 1.0,
+          "tiempo_s": 9.702,
+          "rtf": 8.093,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 261.6
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "a como el ramos.",
+          "wer": 0.75,
+          "tiempo_s": 10.635,
+          "rtf": 6.992,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 260.5
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Ves a comprar mi huella!",
+          "wer": 1.667,
+          "tiempo_s": 12.221,
+          "rtf": 6.716,
+          "ram_pico_mb": 704.6,
+          "cpu_pct": 258.9
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Piscar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 10.803,
+          "rtf": 7.468,
+          "ram_pico_mb": 704.5,
+          "cpu_pct": 259.2
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "de marina foto.",
+          "wer": 0.667,
+          "tiempo_s": 9.582,
+          "rtf": 7.21,
+          "ram_pico_mb": 704.5,
+          "cpu_pct": 261.3
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "¡Polver a ver!",
+          "wer": 0.75,
+          "tiempo_s": 11.632,
+          "rtf": 8.862,
+          "ram_pico_mb": 704.5,
+          "cpu_pct": 259.5
+        }
+      ],
+      "promedios": {
+        "wer": 1.118,
+        "tiempo_s": 22.317,
+        "rtf": 14.159,
+        "ram_pico_mb": 704.6,
+        "cpu_pct": 257.9
+      },
+      "clips_vad": [
+        {
+          "archivo": "frase_00.wav",
+          "transcripcion": "¡Ahora la�! ¡Ahora la�!",
+          "wer": 1.0,
+          "tiempo_s": 55.2,
+          "rtf": 30.018
+        },
+        {
+          "archivo": "frase_01.wav",
+          "transcripcion": "¡Hilarious, clear!",
+          "wer": 1.0,
+          "tiempo_s": 10.081,
+          "rtf": 6.549
+        },
+        {
+          "archivo": "frase_02.wav",
+          "transcripcion": "Que resme lande de ti.",
+          "wer": 0.4,
+          "tiempo_s": 7.052,
+          "rtf": 4.218
+        },
+        {
+          "archivo": "frase_03.wav",
+          "transcripcion": "¡No, no, no, no, no, no, no, no.",
+          "wer": 2.0,
+          "tiempo_s": 27.987,
+          "rtf": 19.395
+        },
+        {
+          "archivo": "frase_04.wav",
+          "transcripcion": "van a ir con vos",
+          "wer": 1.667,
+          "tiempo_s": 9.594,
+          "rtf": 8.003
+        },
+        {
+          "archivo": "frase_05.wav",
+          "transcripcion": "a como el ramos.",
+          "wer": 0.75,
+          "tiempo_s": 10.152,
+          "rtf": 6.675
+        },
+        {
+          "archivo": "frase_06.wav",
+          "transcripcion": "¡Ves a comprar mi huella!",
+          "wer": 1.667,
+          "tiempo_s": 12.251,
+          "rtf": 6.733
+        },
+        {
+          "archivo": "frase_07.wav",
+          "transcripcion": "¡Piscar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 11.53,
+          "rtf": 7.971
+        },
+        {
+          "archivo": "frase_08.wav",
+          "transcripcion": "Puma mi mafete",
+          "wer": 1.0,
+          "tiempo_s": 10.115,
+          "rtf": 7.611
+        },
+        {
+          "archivo": "frase_09.wav",
+          "transcripcion": "¡Oye, vaga, vaga!",
+          "wer": 1.0,
+          "tiempo_s": 11.408,
+          "rtf": 8.691
+        }
+      ],
+      "promedios_vad": {
+        "wer": 1.148,
+        "tiempo_s": 16.537,
+        "rtf": 10.586
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-tiny_float32_beam3_best1",
+      "config": {
+        "modelo": "tiny",
+        "compute_type": "float32",
+        "beam_size": 3,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 0.77,
+      "ram_carga_mb": 529.8,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "¡Ara, ramsas, y ahora ve la mía!",
+          "wer": 1.75,
+          "tiempo_s": 68.139,
+          "rtf": 37.054,
+          "ram_pico_mb": 649.3,
+          "cpu_pct": 255.6
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "¡Hirá la izquierda!",
+          "wer": 0.5,
+          "tiempo_s": 11.333,
+          "rtf": 7.362,
+          "ram_pico_mb": 650.7,
+          "cpu_pct": 262.7
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "Que vés de lámpe de ti.",
+          "wer": 0.4,
+          "tiempo_s": 4.86,
+          "rtf": 2.907,
+          "ram_pico_mb": 651.0,
+          "cpu_pct": 265.8
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "¡No, no, no, no, no, no, no, no, no, no.",
+          "wer": 2.5,
+          "tiempo_s": 36.693,
+          "rtf": 25.428,
+          "ram_pico_mb": 650.9,
+          "cpu_pct": 265.5
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "¡Anaudomo!",
+          "wer": 1.0,
+          "tiempo_s": 10.532,
+          "rtf": 8.786,
+          "ram_pico_mb": 650.9,
+          "cpu_pct": 262.5
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "a la cómoda y la mas.",
+          "wer": 1.5,
+          "tiempo_s": 11.207,
+          "rtf": 7.368,
+          "ram_pico_mb": 651.2,
+          "cpu_pct": 260.9
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Ves a comprar mi huella!",
+          "wer": 1.667,
+          "tiempo_s": 11.711,
+          "rtf": 6.436,
+          "ram_pico_mb": 651.2,
+          "cpu_pct": 259.7
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Pistar mi monfego!",
+          "wer": 1.0,
+          "tiempo_s": 11.641,
+          "rtf": 8.047,
+          "ram_pico_mb": 650.9,
+          "cpu_pct": 261.0
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "Puma y a fuego",
+          "wer": 1.333,
+          "tiempo_s": 10.594,
+          "rtf": 7.971,
+          "ram_pico_mb": 652.7,
+          "cpu_pct": 260.8
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "¡Polver a ver si!",
+          "wer": 0.75,
+          "tiempo_s": 11.264,
+          "rtf": 8.582,
+          "ram_pico_mb": 652.7,
+          "cpu_pct": 260.9
+        }
+      ],
+      "promedios": {
+        "wer": 1.24,
+        "tiempo_s": 18.797,
+        "rtf": 11.994,
+        "ram_pico_mb": 652.7,
+        "cpu_pct": 261.5
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-base_int8_beam1_best1",
+      "config": {
+        "modelo": "base",
+        "compute_type": "int8",
+        "beam_size": 1,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 1.28,
+      "ram_carga_mb": 568.0,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "a avanza hacia adelante",
+          "wer": 0.25,
+          "tiempo_s": 6.043,
+          "rtf": 3.286,
+          "ram_pico_mb": 659.1,
+          "cpu_pct": 260.4
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "Y a la misquera.",
+          "wer": 0.5,
+          "tiempo_s": 13.532,
+          "rtf": 8.791,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 264.1
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "que es delante de ti",
+          "wer": 0.2,
+          "tiempo_s": 8.954,
+          "rtf": 5.355,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 266.1
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "que no va a haber la cosa.",
+          "wer": 1.25,
+          "tiempo_s": 14.445,
+          "rtf": 10.01,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 264.9
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un como",
+          "wer": 0.667,
+          "tiempo_s": 11.5,
+          "rtf": 9.593,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 265.4
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "Ah, como tenias mas.",
+          "wer": 0.75,
+          "tiempo_s": 12.538,
+          "rtf": 8.243,
+          "ram_pico_mb": 684.6,
+          "cpu_pct": 265.4
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Disa coplada, el huello!",
+          "wer": 1.333,
+          "tiempo_s": 14.851,
+          "rtf": 8.162,
+          "ram_pico_mb": 684.6,
+          "cpu_pct": 264.1
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "y se ha un hombre",
+          "wer": 1.333,
+          "tiempo_s": 12.612,
+          "rtf": 8.718,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 264.1
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "te malí a ferre.",
+          "wer": 1.333,
+          "tiempo_s": 13.008,
+          "rtf": 9.788,
+          "ram_pico_mb": 684.5,
+          "cpu_pct": 262.0
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 5.916,
+          "rtf": 4.507,
+          "ram_pico_mb": 684.4,
+          "cpu_pct": 263.8
+        }
+      ],
+      "promedios": {
+        "wer": 0.787,
+        "tiempo_s": 11.34,
+        "rtf": 7.645,
+        "ram_pico_mb": 684.6,
+        "cpu_pct": 264.0
+      },
+      "clips_vad": [
+        {
+          "archivo": "frase_00.wav",
+          "transcripcion": "a avanza hacia adelante",
+          "wer": 0.25,
+          "tiempo_s": 5.897,
+          "rtf": 3.207
+        },
+        {
+          "archivo": "frase_01.wav",
+          "transcripcion": "Y a la misquera.",
+          "wer": 0.5,
+          "tiempo_s": 14.016,
+          "rtf": 9.105
+        },
+        {
+          "archivo": "frase_02.wav",
+          "transcripcion": "que es melante de ti",
+          "wer": 0.4,
+          "tiempo_s": 13.889,
+          "rtf": 8.307
+        },
+        {
+          "archivo": "frase_03.wav",
+          "transcripcion": "que no va a haber la cosa.",
+          "wer": 1.25,
+          "tiempo_s": 13.832,
+          "rtf": 9.586
+        },
+        {
+          "archivo": "frase_04.wav",
+          "transcripcion": "para un como",
+          "wer": 0.667,
+          "tiempo_s": 11.03,
+          "rtf": 9.201
+        },
+        {
+          "archivo": "frase_05.wav",
+          "transcripcion": "Ah, como tenias mas.",
+          "wer": 0.75,
+          "tiempo_s": 12.75,
+          "rtf": 8.383
+        },
+        {
+          "archivo": "frase_06.wav",
+          "transcripcion": "¡Disa copla del Wii U!",
+          "wer": 1.333,
+          "tiempo_s": 15.18,
+          "rtf": 8.342
+        },
+        {
+          "archivo": "frase_07.wav",
+          "transcripcion": "¡Un chateo monjeo!",
+          "wer": 1.0,
+          "tiempo_s": 11.889,
+          "rtf": 8.218
+        },
+        {
+          "archivo": "frase_08.wav",
+          "transcripcion": "de maio a feo de",
+          "wer": 1.667,
+          "tiempo_s": 14.147,
+          "rtf": 10.644
+        },
+        {
+          "archivo": "frase_09.wav",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 6.072,
+          "rtf": 4.626
+        }
+      ],
+      "promedios_vad": {
+        "wer": 0.807,
+        "tiempo_s": 11.87,
+        "rtf": 7.962
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-base_int8_beam3_best1",
+      "config": {
+        "modelo": "base",
+        "compute_type": "int8",
+        "beam_size": 3,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 1.3,
+      "ram_carga_mb": 636.0,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "Ah, avanza, si avilante.",
+          "wer": 0.75,
+          "tiempo_s": 6.826,
+          "rtf": 3.712,
+          "ram_pico_mb": 696.6,
+          "cpu_pct": 262.5
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "Y a la izquierda.",
+          "wer": 0.25,
+          "tiempo_s": 6.559,
+          "rtf": 4.261,
+          "ram_pico_mb": 739.6,
+          "cpu_pct": 262.5
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "que es pelante de ti",
+          "wer": 0.4,
+          "tiempo_s": 13.263,
+          "rtf": 7.933,
+          "ram_pico_mb": 739.8,
+          "cpu_pct": 262.4
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "que no va a haber la cofía.",
+          "wer": 1.25,
+          "tiempo_s": 18.885,
+          "rtf": 13.088,
+          "ram_pico_mb": 739.9,
+          "cpu_pct": 225.4
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un comodo",
+          "wer": 0.667,
+          "tiempo_s": 15.109,
+          "rtf": 12.604,
+          "ram_pico_mb": 739.8,
+          "cpu_pct": 211.3
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "Ah, como tenias mas.",
+          "wer": 0.75,
+          "tiempo_s": 14.736,
+          "rtf": 9.688,
+          "ram_pico_mb": 742.6,
+          "cpu_pct": 259.5
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Puesa coplado! ¡Muera yo!",
+          "wer": 1.333,
+          "tiempo_s": 23.103,
+          "rtf": 12.696,
+          "ram_pico_mb": 742.6,
+          "cpu_pct": 262.3
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Caro! ¡Montero!",
+          "wer": 1.0,
+          "tiempo_s": 13.25,
+          "rtf": 9.159,
+          "ram_pico_mb": 742.6,
+          "cpu_pct": 260.5
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "que me ha ido a ferre",
+          "wer": 2.0,
+          "tiempo_s": 13.398,
+          "rtf": 10.081,
+          "ram_pico_mb": 742.7,
+          "cpu_pct": 262.3
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 6.405,
+          "rtf": 4.88,
+          "ram_pico_mb": 742.6,
+          "cpu_pct": 257.9
+        }
+      ],
+      "promedios": {
+        "wer": 0.865,
+        "tiempo_s": 13.153,
+        "rtf": 8.81,
+        "ram_pico_mb": 742.7,
+        "cpu_pct": 252.7
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-base_int8_beam5_best3",
+      "config": {
+        "modelo": "base",
+        "compute_type": "int8",
+        "beam_size": 5,
+        "best_of": 3
+      },
+      "tiempo_carga_s": 1.27,
+      "ram_carga_mb": 705.4,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "Ah, avanza, si avilante.",
+          "wer": 0.75,
+          "tiempo_s": 7.041,
+          "rtf": 3.829,
+          "ram_pico_mb": 750.5,
+          "cpu_pct": 259.5
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "Y a la izquierda.",
+          "wer": 0.25,
+          "tiempo_s": 6.834,
+          "rtf": 4.439,
+          "ram_pico_mb": 779.0,
+          "cpu_pct": 257.7
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "que resmelante de ti.",
+          "wer": 0.4,
+          "tiempo_s": 11.406,
+          "rtf": 6.822,
+          "ram_pico_mb": 779.2,
+          "cpu_pct": 247.0
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "No, no, no, no, no, no, no, no.",
+          "wer": 2.0,
+          "tiempo_s": 7.782,
+          "rtf": 5.393,
+          "ram_pico_mb": 866.9,
+          "cpu_pct": 259.7
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un comodo",
+          "wer": 0.667,
+          "tiempo_s": 14.849,
+          "rtf": 12.386,
+          "ram_pico_mb": 866.9,
+          "cpu_pct": 248.1
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "Ah, como tenias mas.",
+          "wer": 0.75,
+          "tiempo_s": 19.623,
+          "rtf": 12.901,
+          "ram_pico_mb": 866.9,
+          "cpu_pct": 250.4
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Puesa coplado! ¡Muera yo!",
+          "wer": 1.333,
+          "tiempo_s": 55.595,
+          "rtf": 30.552,
+          "ram_pico_mb": 866.9,
+          "cpu_pct": 257.8
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "¡Cado Monjero!",
+          "wer": 1.0,
+          "tiempo_s": 16.576,
+          "rtf": 11.459,
+          "ram_pico_mb": 867.0,
+          "cpu_pct": 249.9
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "que me ha ido a ferre",
+          "wer": 2.0,
+          "tiempo_s": 16.565,
+          "rtf": 12.464,
+          "ram_pico_mb": 867.1,
+          "cpu_pct": 248.3
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 6.504,
+          "rtf": 4.955,
+          "ram_pico_mb": 866.9,
+          "cpu_pct": 255.7
+        }
+      ],
+      "promedios": {
+        "wer": 0.94,
+        "tiempo_s": 16.277,
+        "rtf": 10.52,
+        "ram_pico_mb": 867.1,
+        "cpu_pct": 253.4
+      }
+    },
+    {
+      "motor": "faster-whisper",
+      "nombre": "whisper-base_float32_beam1_best1",
+      "config": {
+        "modelo": "base",
+        "compute_type": "float32",
+        "beam_size": 1,
+        "best_of": 1
+      },
+      "tiempo_carga_s": 1.21,
+      "ram_carga_mb": 836.0,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "a avanza hacia adelante.",
+          "wer": 0.25,
+          "tiempo_s": 59.419,
+          "rtf": 32.312,
+          "ram_pico_mb": 1038.2,
+          "cpu_pct": 258.8
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "Y alas, ¡quieras!",
+          "wer": 1.0,
+          "tiempo_s": 24.086,
+          "rtf": 15.646,
+          "ram_pico_mb": 1055.9,
+          "cpu_pct": 264.1
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "que es melante de ti.",
+          "wer": 0.4,
+          "tiempo_s": 21.873,
+          "rtf": 13.083,
+          "ram_pico_mb": 1061.4,
+          "cpu_pct": 266.0
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "¡No, la me la cofí!",
+          "wer": 1.0,
+          "tiempo_s": 44.864,
+          "rtf": 31.091,
+          "ram_pico_mb": 1076.4,
+          "cpu_pct": 260.1
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "para un comodo",
+          "wer": 0.667,
+          "tiempo_s": 18.721,
+          "rtf": 15.616,
+          "ram_pico_mb": 1061.6,
+          "cpu_pct": 261.1
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "a comoden llamas",
+          "wer": 0.75,
+          "tiempo_s": 21.084,
+          "rtf": 13.861,
+          "ram_pico_mb": 1070.5,
+          "cpu_pct": 266.3
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "¡Dis acopla! ¡Milware!",
+          "wer": 1.0,
+          "tiempo_s": 30.618,
+          "rtf": 16.826,
+          "ram_pico_mb": 1062.0,
+          "cpu_pct": 261.0
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "y a un hombre.",
+          "wer": 1.0,
+          "tiempo_s": 25.064,
+          "rtf": 17.327,
+          "ram_pico_mb": 1061.9,
+          "cpu_pct": 246.4
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "que me ha ido a ferre.",
+          "wer": 2.0,
+          "tiempo_s": 22.827,
+          "rtf": 17.175,
+          "ram_pico_mb": 1064.6,
+          "cpu_pct": 255.9
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 8.382,
+          "rtf": 6.386,
+          "ram_pico_mb": 1058.9,
+          "cpu_pct": 274.3
+        }
+      ],
+      "promedios": {
+        "wer": 0.832,
+        "tiempo_s": 27.694,
+        "rtf": 17.932,
+        "ram_pico_mb": 1076.4,
+        "cpu_pct": 261.4
+      },
+      "clips_vad": [
+        {
+          "archivo": "frase_00.wav",
+          "transcripcion": "a avanza hacia adelante.",
+          "wer": 0.25,
+          "tiempo_s": 15.33,
+          "rtf": 8.337
+        },
+        {
+          "archivo": "frase_01.wav",
+          "transcripcion": "Y alas, ¡quie!",
+          "wer": 1.0,
+          "tiempo_s": 22.975,
+          "rtf": 14.925
+        },
+        {
+          "archivo": "frase_02.wav",
+          "transcripcion": "que viste la mante de ti",
+          "wer": 0.6,
+          "tiempo_s": 21.257,
+          "rtf": 12.714
+        },
+        {
+          "archivo": "frase_03.wav",
+          "transcripcion": "¡No, la mea la cofía!",
+          "wer": 1.0,
+          "tiempo_s": 25.413,
+          "rtf": 17.612
+        },
+        {
+          "archivo": "frase_04.wav",
+          "transcripcion": "para un comodo",
+          "wer": 0.667,
+          "tiempo_s": 20.376,
+          "rtf": 16.997
+        },
+        {
+          "archivo": "frase_05.wav",
+          "transcripcion": "a como tenias mas.",
+          "wer": 0.75,
+          "tiempo_s": 21.625,
+          "rtf": 14.217
+        },
+        {
+          "archivo": "frase_06.wav",
+          "transcripcion": "¡Dis a coplar el huello!",
+          "wer": 1.667,
+          "tiempo_s": 25.775,
+          "rtf": 14.165
+        },
+        {
+          "archivo": "frase_07.wav",
+          "transcripcion": "¡Susca un hombre!",
+          "wer": 0.667,
+          "tiempo_s": 20.901,
+          "rtf": 14.449
+        },
+        {
+          "archivo": "frase_08.wav",
+          "transcripcion": "que me ha ido a ferre.",
+          "wer": 2.0,
+          "tiempo_s": 22.397,
+          "rtf": 16.852
+        },
+        {
+          "archivo": "frase_09.wav",
+          "transcripcion": "Olver a la base.",
+          "wer": 0.25,
+          "tiempo_s": 8.503,
+          "rtf": 6.478
+        }
+      ],
+      "promedios_vad": {
+        "wer": 0.885,
+        "tiempo_s": 20.455,
+        "rtf": 13.675
+      }
+    },
+    {
+      "motor": "vosk",
+      "nombre": "vosk-vosk-model-small-es-0.42",
+      "config": {
+        "modelo": "vosk-model-small-es-0.42"
+      },
+      "tiempo_carga_s": 2.22,
+      "ram_carga_mb": 811.7,
+      "clips": [
+        {
+          "archivo": "frase_00.wav",
+          "duracion_audio_s": 1.84,
+          "ground_truth": "ana avanza hacia adelante",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_s": 2.309,
+          "rtf": 1.256,
+          "ram_pico_mb": 811.7,
+          "cpu_pct": 99.6
+        },
+        {
+          "archivo": "frase_01.wav",
+          "duracion_audio_s": 1.54,
+          "ground_truth": "gira a la izquierda",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_s": 1.337,
+          "rtf": 0.868,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.2
+        },
+        {
+          "archivo": "frase_02.wav",
+          "duracion_audio_s": 1.67,
+          "ground_truth": "qué ves delante de ti",
+          "transcripcion": "igualmente",
+          "wer": 1.0,
+          "tiempo_s": 1.876,
+          "rtf": 1.122,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.7
+        },
+        {
+          "archivo": "frase_03.wav",
+          "duracion_audio_s": 1.44,
+          "ground_truth": "llévame a la cocina",
+          "transcripcion": "igual",
+          "wer": 1.0,
+          "tiempo_s": 2.601,
+          "rtf": 1.803,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.3
+        },
+        {
+          "archivo": "frase_04.wav",
+          "duracion_audio_s": 1.2,
+          "ground_truth": "para el robot",
+          "transcripcion": "",
+          "wer": 1.0,
+          "tiempo_s": 1.229,
+          "rtf": 1.025,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.0
+        },
+        {
+          "archivo": "frase_05.wav",
+          "duracion_audio_s": 1.52,
+          "ground_truth": "ana cómo te llamas",
+          "transcripcion": "voz",
+          "wer": 1.0,
+          "tiempo_s": 1.841,
+          "rtf": 1.21,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.5
+        },
+        {
+          "archivo": "frase_06.wav",
+          "duracion_audio_s": 1.82,
+          "ground_truth": "desacoplar del muelle",
+          "transcripcion": "es muy",
+          "wer": 1.0,
+          "tiempo_s": 2.583,
+          "rtf": 1.419,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.2
+        },
+        {
+          "archivo": "frase_07.wav",
+          "duracion_audio_s": 1.45,
+          "ground_truth": "buscar un objeto",
+          "transcripcion": "sí",
+          "wer": 1.0,
+          "tiempo_s": 1.381,
+          "rtf": 0.954,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.6
+        },
+        {
+          "archivo": "frase_08.wav",
+          "duracion_audio_s": 1.33,
+          "ground_truth": "tomar una foto",
+          "transcripcion": "como",
+          "wer": 1.0,
+          "tiempo_s": 1.697,
+          "rtf": 1.277,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.1
+        },
+        {
+          "archivo": "frase_09.wav",
+          "duracion_audio_s": 1.31,
+          "ground_truth": "volver a la base",
+          "transcripcion": "el agua",
+          "wer": 1.0,
+          "tiempo_s": 1.81,
+          "rtf": 1.379,
+          "ram_pico_mb": 812.3,
+          "cpu_pct": 100.5
+        }
+      ],
+      "promedios": {
+        "wer": 1.0,
+        "tiempo_s": 1.866,
+        "rtf": 1.231,
+        "ram_pico_mb": 812.3,
+        "cpu_pct": 100.3
+      },
+      "chunks": {
+        "1000": {
+          "tiempo_s": 2.362,
+          "wer": 1.0
+        },
+        "2000": {
+          "tiempo_s": 2.34,
+          "wer": 1.0
+        },
+        "4000": {
+          "tiempo_s": 2.346,
+          "wer": 1.0
+        },
+        "8000": {
+          "tiempo_s": 2.345,
+          "wer": 1.0
+        }
+      }
+    }
+  ]
+}
