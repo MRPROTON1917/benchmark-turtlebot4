@@ -10,7 +10,7 @@ Hardware objetivo: Raspberry Pi 4, 4 GB RAM, ARM Cortex-A72, sin GPU.
 | `bench_stt_exhaustivo.py` | faster-whisper (tiny/base, int8/fp32, beam 1-5, VAD) vs Vosk | `resultados/bench_stt_exhaustivo.json` |
 | `bench_tts_exhaustivo.py` | pyttsx3 (5 rates) vs Piper (5 configs length/noise) | `resultados/bench_tts_exhaustivo.json` |
 | `bench_llm_escenarios.py` | Qwen2.5-0.5B vs TinyLlama-1.1B vs Phi-2 — barrido de max_tokens, n_ctx, n_threads | `resultados/bench_llm_escenarios.json` + gráficas PNG |
-| `generar_informe.py` | Genera gráficas PNG e informe HTML a partir de los JSON | `resultados/graficas/` + `informe_benchmark.html` |
+| `generar_informe.py` | Genera gráficas PNG a partir de los JSON | `resultados/graficas/` |
 
 ## Instalación
 
@@ -86,11 +86,11 @@ python3 bench_llm_escenarios.py --quick           # 2 prompts por escenario
 python3 bench_llm_escenarios.py --skip-phi2       # omitir Phi-2 (ahorra RAM)
 ```
 
-### Generar informe y gráficas
+### Generar gráficas
 ```bash
 # Requiere que existan los JSON en resultados/
 python3 generar_informe.py
-# Abre resultados/informe_benchmark.html en el navegador
+# Las PNGs se guardan en resultados/
 ```
 
 ## Métricas
